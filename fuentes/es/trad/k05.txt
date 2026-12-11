@@ -1,0 +1,111 @@
+# Banco 2 (1): Billy McDonald, Larry Jones, Carol y Deborah
+1350E|El hombre tenía el pelo castaño y los ojos azules.
+13527|Billy estaba sentado en la barra, fumando.
+13543|Billy miró a J.B. con cara desafiante.
+13565|¿Qué pasa?
+1356B|¿Qué pasa, eh?
+13573|Yo soy el Billy McDonald que busca. ¿Qué quiere de mí?
+135A2|Gracias a Dios, antecedentes todavía no tengo.
+135B6|¿Cree que ando metido en algo turbio?
+135DA|J.B. llamó al encargado.
+135E9|«No moleste a los demás clientes». Billy agarró a J.B. del brazo.
+13611|Eh, eh, nada de historias feas.
+13626|Ja, ja, un robo de joyas. En esta ciudad eso no es nada raro.
+1364F|Eso no tiene nada que ver conmigo.
+13664|Vaya, ¿que han matado a Michael? Qué interesante.
+13685|¡Yo no he hecho nada!
+1369A|¿Es usted quien me busca?
+136AC|¿La noche del 30 de diciembre? Aquí, claro, trabajando para una panda de borrachos.
+136D8|Lo siento, pero ya no quiero hablar con usted.
+136EE|¿El Lamento Azul? ¿De qué habla?
+13700|Las joyas, al final, siempre desaparecen.
+13719|Me vea con quien me vea, a usted qué le importa.
+13732|Sí, con quien me veía era... con Sara.
+13748|Aunque no lo parezca, con el dinero soy honrado.
+1375F|Yo no vivo de lo que me regalan las mujeres.
+13774|¿Sara? ¿Qué Sara? Y no me pregunte qué hago con las mujeres, que eso no se pregunta. ¿Usted nunca se ha acostado con una?
+137B9|Aquí, trabajando.
+137CC|Por cierto, ¿quién le habló de mí? ¿Qué? ¿Michael Walker? ¡Maldita sea, ese canalla!
+13805|Tranquilo. No voy a hacer nada de lo que usted teme.
+13827|No conozco a esa mujer...
+1383A|No me gusta hablar de la vida de los demás.
+13852|Pues no lo sé.
+1385E|¿Y qué ha hecho ese?
+13872|¿Usted qué está investigando?
+13884|No lo sé.
+1388B|Ah, la niña rica y tonta que va detrás de Michael. Pobre: como todas, le dará hasta el último dólar y, cuando ya no le sirva, él se largará.
+138E5|¿Alguien se cree lo que dice ese? Yo no me fío de un tío que se gana la vida escribiendo.
+1391D|Se merecía que lo mataran.
+1392C|No lo sé.
+13933|¿La hermana de Michael? Primera noticia. Ese tiene hermanas, primas y «parientas» por todas partes. Eso sí, madre y abuela solo tenía una.
+139A3|No lo sé.
+139C7|Pero ¿qué dices?
+139D9|¿Y qué quiere que le diga enseñándome esto?
+139F8|El joven parecía poco seguro de sí mismo.
+13A11|Al ver a J.B., Larry intentó escabullirse.
+13A2D|¿Q-qué quiere hablar conmigo?
+13A47|Soy Larry Jones. Actor. Aunque todavía no he salido en nada importante...
+13A78|Esto... ¿qué quiere preguntarme?
+13A90|¿Q-qué se supone que he hecho yo?
+13AA6|J.B. llamó a Howard.
+13AB6|J.B. pensó que no servía de nada registrar aquí.
+13ACD|¿P-por qué me pregunta a mí por ese caso?
+13AE9|¡N-ni hablar! ¡Yo no he hecho nada!
+13AFF|Yo no sé nada de eso.
+13B10|No lo sé.
+13B14|¿Downhill? N-no lo sé.
+13B2D|¿Qué pasa?
+13B36|Estaba en mi cuarto. Sí, solo.
+13B4E|¿Cómo quiere que demuestre que estaba en mi casa?
+13B73|No lo sé.
+13B79|Es que no tengo confianza en mí mismo...
+13B8D|Las mujeres... no se me dan muy bien.
+13BA7|En una fiesta en casa de un amigo. Hacía tiempo que no me lo pasaba tan bien.
+13BD6|Por cierto, ¿usted a qué se dedica? ¿Eh? ¡¡Detective!!
+13BFF|N-no lo sé...
+13C09|No conozco a esa persona.
+13C24|Yo no lo sé.
+13C2E|Solo es un conocido.
+13C3E|Casi no he hablado con él. Cuando viene, siempre lo acompaña su madre. Si quiere verlo, quizá lo encuentre en su casa del East Village.
+13C9C|Es la hermana de Michael. Algo raro hoy en día: nunca le lleva la contraria a Michael.
+13CCE|Nunca he hablado con la madre de Ted. Me da miedo esa mujer.
+13CF5|No lo sé.
+13D01|Esa persona... no la soporto.
+13D1D|¿A qué viene eso ahora? Yo no sé nada.
+13D38|¿Qué pasa con esto?
+13D4E|Era una señora distinguida, de sonrisa amable.
+13D68|Me llamo Carol Jackson. ¿De qué se trata?
+13D85|Usted era el señor Harold, ¿verdad?
+13D92|Está aquí mi madre. ¿Quiere preguntarle algo?
+13DAF|Lo siento mucho, pero molesta a los demás clientes.
+13DD2|Dicen que han matado a la persona que iba a trabajar en este local.
+13DF3|No me diga que Cindy tiene algo que ver con ese caso.
+13E14|Sí, lo sé. Pero estoy harta de hablar de joyas. Me recuerda a mi exmarido.
+13E4B|Yo no sé nada.
+13E5B|Sí, me llevé un buen susto cuando supe que habían matado a Michael Walker. A Cindy también le ha afectado mucho...
+13E9C|Pues yo no lo sé.
+13EA8|¿Qué desea?
+13EB1|Sí, era la mujer que iba a venir a una entrevista.
+13ED0|Sí, es cliente desde que abrimos. Cuando dije que buscábamos pianista, nos recomendó a esa mujer.
+13F19|El señor Holdman es un hombre íntegro. ¿Él, el asesino? Qué disparate.
+13F43|Cindy es mi hija. ¿Y usted de qué conoce a Cindy?
+13F6B|Parece una rebelde, pero en el fondo es una chica de buen corazón.
+13F9A|¿Lo conoce? Me separé de Clark hace 2 años.
+13FBF|Mi hija lo trajo diciendo que quería casarse con él, pero se ve a la legua que es un sinvergüenza. Mira que encapricharse de un hombre así...
+14012|Ah, la hermana del hombre que trajo Cindy.
+14032|J.B. entró y le dijo a la camarera que quería preguntar por Sara Shields. Apareció la dueña.
+14064|Al ver a J.B., apareció Carol Jackson.
+14082|Ese día, a fin de año, no dábamos abasto. Y justo entonces mi hija se presentó con un hombre raro. Sí, con un tal Michael Walker.
+140ED|Veo que sabe que estoy divorciada. Mi exmarido no dejaba a las mujeres y además no se llevaba bien con mi madre...
+14139|Michael Walker vino a pedirme dinero para publicar su novela, pero le dije que no rotundamente.
+14177|Cindy no sabe nada de la vida. Salir con un hombre así, qué disparate. ¿Qué estará haciendo su padre?
+141B9|No, nada.
+141C3|No sé nada.
+141D8|Eso se lo regalé yo a mi hija por su cumpleaños.
+141F8|No lo sé.
+14210|Era una señora con pinta de charlatana.
+14221|Yo soy Deborah, la madre de Carol.
+14239|Vaya, es usted.
+14247|¡Carol! Te busca un cliente.
+1425C|Molesta usted a los demás clientes.
+1426E|Sí, ya lo sé. Dicen que han matado a esa persona.

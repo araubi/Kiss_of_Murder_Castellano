@@ -1,0 +1,121 @@
+# Banco 2 (3): Eddie Kahn, Karen Steinhart, Vicky Holdman
+1560E|Billy no está, no.
+1561C|Ni hablar. En esta casa no hay na raro.
+15637|Señor, de muertes no se habla en una taberna. Aquí se viene a beber y a pasarlo bien.
+1566B|Yo no sé na.
+15678|No sé na.
+15682|No sé na.
+1568C|Señor, ¿por qué mataron a Billy?
+156A2|¿Qué pasa, hombre?
+156A9|Vaya, ¿así que busca usté a esa guapetona? Pero si era clienta de aquí o no, eso no lo sé yo.
+156F1|Billy tiene mala lengua, pero es buen chaval. Se lo digo yo: no es de los que matan por dinero.
+1572D|No sé na.
+15740|Señor... Billy ha muerto. Lo atropelló un coche delante del Lincoln Center...
+15774|J.B. entró en el local y se acercó al hombre de la barra.
+15791|¡Anda! ¿Usté otra vez?
+157A2|¿La noche del 30 de diciembre? Pos aquí, trabajando. Billy se largó a no sé dónde y tardó en volver, y no paramos.
+157F1|Yo a la gente la calo con verla. Usté es detective... no, policía. Y cuando bebe, siempre bourbon. ¿A que he acertao?
+1584E|Por cierto, Billy anda loco por una mujer. Se ven a escondidas casi cada noche. No será usté el marido de... Ay, perdone, qué cosas digo.
+158B6|Yo no sé na.
+158C7|¡Anda, ese pendiente lo llevaba la clienta que venía cada noche a ver a Billy! Una guapetona con gafas de sol y un pañuelo negro en la cabeza. Ahora que lo pienso, ya no viene.
+1592B|Yo no sé na.
+15956|Tenía el pelo pelirrojo y los ojos de un azul intenso.
+15974|Miraba a J.B. con fastidio.
+15991|Karen había perdido la calma.
+159A6|¿Aún quiere algo de mí?
+159B8|¿Qué?
+159BD|Señor Harold, ya no tengo nada que hablar con usted.
+159D4|Yo soy Karen Steinhart. ¿Y usted quién es? No es el que vino la otra vez. ¿Cómo? ¿J.B. Harold...?
+15A0E|Está investigando mi vida, ¿verdad?
+15A25|Es usted un hombre de cuidado.
+15A38|David ha vuelto a casa...
+15A4A|Ahora estoy sola.
+15A55|Está bien... Registre lo que quiera.
+15A6B|Me niego.
+15A73|Me impresionó mucho que mataran a Sara. Era mi única hermana. ¿Cómo no voy a estar triste?
+15AA9|¿No pensará que yo maté a Sara?
+15AD1|Eso pregúnteselo a David. Me ha dicho que no le cuente nada.
+15AFE|...
+15B02|Que a Sara le pasara eso en Liberty Town... Esa chica nunca me contaba nada.
+15B3F|¿Cómo? ¿Que han matado a Michael Walker...?
+15B59|¡Ya le he dicho que nunca he visto a ese hombre!
+15B77|Estoy harta de que me pregunten por muertos.
+15B8F|Váyase ya, por favor.
+15B9D|Salió una mujer muy arreglada.
+15BB0|Salió Karen.
+15BBA|¿Qué desea?
+15BC6|¿La noche en que mataron a Sara? Aquí, claro. David volvió pasadas las 12, y justo después Vicky llamó y me contó lo de Sara.
+15C16|¿Q-qué pasa? Yo no salí a ninguna parte...
+15C31|Qué zafiro tan precioso. Dicen que su azul es el de los ojos de una doncella que, llorando un amor imposible, se arrojó al mar.
+15C76|No sé con quién salía esa chica.
+15C94|Bueno, somos un matrimonio. A veces hay momentos difíciles, pero nos va bien.
+15CC2|¿C-cómo... cómo sabe usted eso...?
+15CD8|Ese hombre sabe lo de mi época en Chinatown...
+15CF1|Sara...
+15D02|¿De verdad es usted investigador de seguros?
+15D18|Oiga, en realidad es un detective de Liberty Town, ¿no? Me lo ha dicho David. Que no me fíe de usted.
+15D57|¿Conoce a Sara? Entonces lo entenderá: de pequeña lo pasó tan mal que acabó sin saber aceptar la bondad de los demás.
+15DBC|Nunca supe... lo que pensaba esa chica.
+15DDF|David es un hombre bueno. Hasta demasiado para mí.
+15E00|Él no tiene nada que ver con lo de Sara. ¿Entendido?
+15E1D|Dennis y David son viejos amigos. Son totalmente opuestos, pero, qué curioso, se llevan bastante bien.
+15E63|Dennis es tranquilo y amable, pero nunca sabes qué piensa. Ahora que lo digo, Sara también era un poco así.
+15EAB|Con Vicky me canso. Es una niña de buena familia.
+15ED2|Por cierto, últimamente parece que está decaída.
+15EED|Es el dueño de la Joyería Christie. Parece que cuidaba mucho de Sara.
+15F1C|La hija del señor Evans, ¿no? Dicen que la ha engañado un tipo raro. El señor Evans se quejaba.
+15F54|No conozco a esa persona...
+15F62|No lo sé.
+15F67|¿Es verdad que salía con Sara?
+15F7F|No lo sé.
+15F8E|No conozco a ese hombre.
+15F9C|No lo sé.
+15FB1|¿Pero qué dice?
+15FC6|¿Y esto qué?
+15FD9|Era una mujer de pelo castaño y ojos marrones.
+15FF3|Vicky parecía una mujer orgullosa.
+16009|Vicky no quería mirar a J.B. a la cara.
+16025|¿De qué se trata?
+1602E|¿Qué desea preguntarme?
+16040|¿Es usted del seguro? Así que se llama J.B. Harold. No es el que vino la otra vez... Soy Vicky Holdman. ¿Qué desea?
+16098|Ya no tengo nada más que contarle.
+160B4|¿Insinúa que yo he hecho algo? Qué disparate.
+160D1|¿Busca a mi marido?
+160E2|Mi marido ha salido.
+160F0|Vicky no detuvo a J.B.
+16102|Me niego.
+1610C|Del caso de Sara ya he contado lo mismo muchas veces.
+1612B|Ya conté todo lo que vi.
+1613F|Yo no sé nada.
+16150|Ya está bien, por favor. No quiero oír hablar de eso.
+16173|¿Que han matado a Billy McDonald...?
+1618A|.....
+16190|J.B. vio a Vicky, la esposa de Dennis Holdman.
+161AB|Salió Vicky.
+161B6|¿Qué desea?
+161BF|Lo que conté a la policía.
+161CF|Qué pesado. Ya está bien, por favor.
+161E3|Le digo que no vi ningún zafiro.
+161FF|Lo que conté a la policía.
+1620F|Yo... ¡no he visto nada!
+1621F|Dennis y yo somos un matrimonio como otro cualquiera.
+1623A|Dennis y yo...
+16245|Llevar mi galería es casi un juego para mí.
+1626A|Vaya... ¿de qué habla?
+16278|Yo...
+16284|Si quiere, le preparo un té con leche caliente. ¿Le apetece?
+162AC|Por cierto, ¿tienen ya alguna idea de quién mató a Sara?
+162CB|Sí, la vi varias veces. A diferencia de Karen parecía tímida, pero tenía mucho carácter. Las hermanas siempre se parecen en algo.
+16327|¿Por qué vendría Sara a esta ciudad...?
+16343|Desde que mataron a Sara está desanimado. Pero no sé cómo consolarlo.
+1637E|Para serle sincera, David no me gusta. No entiendo cómo Dennis puede ser su amigo.
+163C1|Dennis es honrado, prudente y piensa mucho las cosas.
+163E3|Yo... no sé lo que piensa Dennis.
+16401|El dueño de la joyería preferida de Karen. Me la recomendó, pero allí no hay nada de mi gusto...
+16449|Pues nunca lo he visto.
+1645D|Yo no lo sé.
+1646C|Es la dependienta de mi galería. ¿Le pasa algo? Trabaja muy bien.
+1649B|Pues no lo sé.
+164A5|¿Qué... le pasa a esa persona? Yo... no lo sé.
+164C0|No lo sé...
+164C6|Pues no lo sé.

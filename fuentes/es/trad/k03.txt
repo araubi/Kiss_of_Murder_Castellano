@@ -1,0 +1,111 @@
+# Banco 1 (2)
+117C9|Soy Lisa Francis, la secretaria. Ah, usted investiga el seguro de robo del señor Steinhart. Él ya me avisó. ¿En qué puedo ayudarle?
+11817|¿Qué desea?
+11823|¿Busca al presidente?
+11830|El presidente ha salido.
+1183F|Muy bien. El presidente dejó dicho que investigue todo lo que quiera.
+11866|Lo siento, pero eso no lo permito.
+1187F|Sí, lo sé. A la hermana de una amiga del presidente le pasó algo terrible.
+118AD|Sí, eso también lo oí. Robaron la joya y mataron a una tal Sara Shields, ¿no?
+118DF|No lo sé.
+118EE|¿Desea algo de mí?
+11901|Nunca vi a esa señora. Solo sé que el presidente la ayudaba a buscar trabajo.
+11948|El presidente es serio, honrado y digno de toda confianza. Una persona maravillosa. Lo admiro de corazón.
+11987|Es la esposa del presidente. De buena familia y lo hace todo bien; hasta a mí me da envidia. Además lleva una galería en el West Side, BB 96.
+119F2|Señor Harold, que quede entre nosotros: creo que el presidente y su esposa no se llevan bien. Vi a alguien que parecía ella con un hombre joven.
+11A55|Es amigo del presidente. Ha venido alguna vez. El día después de la muerte de Sara vino a verlo. No sé para qué.
+11AAD|Pues no, nunca la he visto.
+11AC2|Pues no lo sé.
+11ACC|No lo sé.
+11AD7|«¿Quién es usted?». Una mujer salió a recibir a J.B.
+11AF2|Ah, es usted.
+11AFE|Sí, esa noche el presidente fue al cine. A uno del Greenwich Village que se llama Teatro Lala.
+11B3B|Sí, la oficina va bien gracias a la gestión prudente del presidente.
+11B65|Por cierto, últimamente llaman al presidente de forma rara. Es la voz de un hombre joven. Me da mala espina...
+11B9E|¡Qué...! ¿Es un zafiro auténtico?
+11BB5|No lo sé.
+11BC2|No lo sé.
+11BE1|El empleado miraba a J.B. de arriba abajo, como midiéndolo.
+11C05|Sí, soy Max Ryall. Vaya, se sabe mi nombre. ¿Qué, es usted amigo del vejete que vino el otro día?
+11C43|¿Qué quiere?
+11C4B|Si busca al jefe, se lo llamo.
+11C5D|El jefe no está. Se fue a casa.
+11C72|Qué pesado. Vale, mire lo que quiera, pero solo mientras el jefe no está.
+11C9A|¡Eh, quieto! No toque las cosas sin permiso.
+11CB0|Sí, han matado a la hermana de la mujer del jefe, ¿no?
+11CDA|Páguele el seguro cuanto antes. No aguanto al jefe de mal humor todos los días.
+11D0E|Yo no sé nada.
+11CCB|Yo no soy el asesino, ¿eh?
+11D24|¿Qué quiere de mí?
+11D30|¿La hermana del jefe? La vi una vez. A una así no la dejan en paz los hombres. Tenía una cara que los volvía locos.
+11D7B|El jefe es muy agarrado con el dinero.
+11D8E|Dicen que ese ha matado a más de uno.
+11DB5|¿La mujer del jefe? Es celosísima. Una vez pilló al jefe con otra y montó una bronca tremenda aquí mismo. Pobre jefe, vaya rato.
+11E1B|No lo sé.
+11E2E|Al llegar a la oficina, salió un empleado.
+11E43|Vaya, usted otra vez.
+11E4F|Esa noche bebimos con mi jefe a cuenta del presidente de Baker y Cía., un cliente. ¿Dónde está? En la trasera de la calle Canal, entre Chinatown y Little Italy.
+11EBB|Yo eso no lo he visto nunca.
+11ED8|De eso no sé nada. Aquí manda solo el jefe.
+11EFB|Tenga cuidado con el jefe. Es un hombre peligroso.
+11F19|Qué pasada. ¿Esta es la famosa joya?
+11F2E|Yo solo escucho reggae.
+11F3D|No sé qué es eso.
+11F5D|Por cierto, a finales de año el jefe estaba obsesionado con la fecha. «Oye, ¿a qué día estamos?», me preguntaba varias veces al día.
+11FA8|No lo sé.
+11FBB|El hombre llevaba boina y barba.
+11FD6|J.B. decidió hablar con el encargado, Thomas Smith.
+11FF6|Hoy estoy solo.
+12007|J.B. no creía que fuera a encontrar pruebas aquí.
+12023|¿De qué habla? No lo sé.
+12033|No lo sé.
+12046|Creo que nunca he visto a esa persona.
+12063|Es el dueño de este cine. Le encanta el cine y entiende de arte de verdad. Una gran persona.
+120A7|Es la esposa del presidente. Últimamente no la veo. ¿Estará bien? Dicen que el matrimonio no va bien, pero quién sabe.
+12105|Había un hombre en la entrada.
+12114|A finales de año pasábamos reposiciones a petición, toda la noche y cada día una. El 30 vino el señor Holdman. Creo que se fue en el cambio de sesión de las 11.
+12184|Por cierto, ¿por qué me pidió esa película? Sí, la noche del 30 de diciembre la pusimos porque la pidió el señor Holdman. «Adiós, muñeca»...
+121F8|Pues yo no sé nada.
+1222C|El director de la sucursal miraba a J.B. con un puro en la mano.
+12249|Soy Ron Truman. ¿Es usted quien quiere saber de las acciones de la D.D.B. Company? J.B. Harold, ¿eh? Lo recordaré.
+1228F|¿Aún quiere preguntar algo?
+1229F|¿No ha venido a hablar conmigo?
+122B4|J.B. no creía que fuera a encontrar pruebas aquí.
+122D1|No conozco ese caso.
+122E1|Vaya, así que a David Steinhart le robaron una joya.
+12303|Ese caso no tiene que ver con este banco.
+1231E|No conozco a ninguna mujer con ese nombre.
+12337|Qué nombre tan lejano. ¿Ese hombre aún trabaja en Wall Street...?
+12361|Ese era compinche de Steinhart.
+12377|No lo sé.
+1238A|J.B. pidió una entrevista con el director de la sucursal.
+123A5|En mi casa, claro. Mi afición es escuchar música clásica tranquilo junto a la chimenea.
+123DC|Hace 5 años, tres jóvenes anunciaron en la prensa una empresa inventada para captar inversores. Emitieron montones de acciones falsas y desaparecieron con el dinero. Usaron el nombre de este banco.
+1244B|Al tiempo juzgaron a los tres: David Steinhart, Dennis Holdman y Bill Robbins. Un abogado de Washington los defendió y consiguió una condena condicional.
+124B6|Por cierto, ¿qué busca usted? Si es un chantaje, conmigo no.
+124DF|Este zafiro no es auténtico.
+124F1|Los jóvenes de hoy no entienden la verdadera belleza de la música. Por eso escuchan discos tan raros como este.
+12537|No lo sé.
+1255E|Aquello manchó la historia de este banco.
+12578|La camarera parecía muy trabajadora.
+1258F|Soy Patty Lee. ¿Quiere preguntarme algo? Estoy ocupada, pero un ratito sí puedo.
+125BF|¿Qué?
+125C6|¡Jefe!
+125CF|Hay clientes. No me meta en líos.
+125EB|No sé nada. Como soy muy charlatana, el jefe siempre me riñe por contarlo todo.
+1261E|Yo no lo sé.
+12635|¿Qué desea?
+1263E|No lo sé.
+12645|No lo sé.
+1264A|Oiga, ¿ese no será uno con barba y cara de malo? Vino a finales de año y estuvo cuchicheando con el jefe.
+12691|El jefe me ha dicho que no cuente nada de esa persona.
+126AF|Oiga, esa ahora es la mujer de un presidente, pero dicen que era una chica de compañía en una esquina de Chinatown. Al casarse le pidió al jefe que dijera que había trabajado aquí.
+1271C|Yo no lo sé.
+1272B|Sí, ese vino por aquí. A preguntar por lo que hacía antes esa Karen aquí... ¡Huy, se me ha escapado...!
+12770|No lo sé.
+1277B|«¡Bienvenido!». Al entrar J.B., apareció la camarera.
+127A1|Con tanto trabajo no me acuerdo. El jefe nos explota.
+127C7|No lo sé.
+127CE|Si hablo mucho rato, el jefe me riñe.
+127EE|Qué bonito. Es del color del mar profundo.
+12802|Yo no entiendo de eso.

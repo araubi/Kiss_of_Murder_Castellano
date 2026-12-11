@@ -1,0 +1,141 @@
+# Mensajes comunes (1)
+0F800|J.B. salió a investigar.
+0F80C|J.B. estaba ante la oficina de Jud.
+0F821|A J.B. no se le ocurría ningún otro sitio donde preguntar.
+0F83D|Aquí no parecía haber nada que sirviera de prueba.
+0F854|J.B., todavía no sabemos nada de esa persona.
+0F86D|J.B. no llevaba ninguna prueba encima.
+0F87E|J.B. decidió registrar la habitación.
+0F892|J.B. decidió preguntar por el caso.
+0F8A7|Convencido de que aquella persona era la culpable, J.B. fue a por la verdad del caso.
+0F8CB|J.B. no creía que aquella persona supiera la verdad del caso.
+0F8EB|J.B. llegó a un rincón de Wall Street, la calle del dinero.
+0F904|J.B. no sabía dónde estaba la Steinhart Company.
+0F926|J.B. llegó a Chinatown, que bullía de vida asiática.
+0F93F|Recorrió callejones donde se oían lenguas extrañas, pero no encontró ninguna pista del caso.
+0F969|J.B. llegó a SoHo, la meca del arte de los lofts.
+0F980|Sin saber a quién preguntar, J.B. vagó por SoHo.
+0F99F|J.B. llegó al centro.
+0F9AC|J.B. llegó al East Village, un barrio vanguardista y lleno de emociones.
+0F9CF|J.B. llegó a Broadway, donde cada noche se ofrecen mil espectáculos.
+0F9F7|J.B. caminaba mirando los letreros y casi lo tiran al suelo entre la multitud. Aún no sabía moverse por la gran ciudad.
+0FA3A|J.B. llegó a la calle principal de Manhattan, llena de tiendas de lujo y de negocios.
+0FA6F|J.B. no sabía adónde ir.
+0FA84|J.B. llegó al barrio tranquilo y rico del este de Central Park.
+0FAA6|J.B. llegó al oeste de Central Park, verde y rodeado de rascacielos.
+0FACA|J.B. llegó a Harlem, que se extiende al norte de la calle 110.
+0FAE5|J.B. sabía lo peligroso que era ir preguntando por este barrio sin saber a quién.
+0FB15|J.B. fue al Banco de Nueva York a informarse sobre las acciones falsas.
+0FB3D|J.B. salió del banco.
+0FB4C|J.B. llegó a la empresa de David Steinhart, el beneficiario del seguro.
+0FB79|J.B. salió de la oficina.
+0FB8C|J.B. llegó a la oficina de Dennis Holdman.
+0FBAB|J.B. salió de la oficina de Holdman.
+0FBC5|J.B. llegó a un restaurante chino al fondo de un callejón estrecho.
+0FBF0|J.B. salió del restaurante.
+0FC01|J.B. dio con Baker y Cía. y se quedó ante el edificio.
+0FC2E|J.B. salió de Baker y Cía.
+0FC3F|J.B. fue a la academia de baile a ver a Emily Cassidy.
+0FC66|J.B. salió de la academia de baile.
+0FC7C|J.B. llegó al piso de Michael Walker en SoHo.
+0FC9C|J.B. llamó y llamó, pero no salió nadie.
+0FCB4|Nadie contestó desde dentro.
+0FCC3|La puerta estaba cerrada con llave.
+0FCD3|J.B. salió del edificio.
+0FCE6|J.B. llegó a la tienda de regalos donde trabaja Annie Davis, la vecina de Sara Shields.
+0FD19|J.B. salió de Too Good.
+0FD2F|J.B. llegó al piso donde mataron a Sara.
+0FD48|No se veía a nadie.
+0FD53|No salió nadie.
+0FD60|J.B. salió del edificio.
+0FD6E|J.B. fue a ver a Cindy Evans a una tienda de discos muy moderna.
+0FD9D|J.B. salió de la tienda.
+0FDAD|J.B. llegó a un cine pequeño del Off-Broadway.
+0FDD0|J.B. salió del cine.
+0FDE0|J.B. estaba ante un restaurante llamado Gazebo, con un letrero que decía «Langosta fresca».
+0FE20|J.B. salió del restaurante.
+0FE34|J.B. llegó a casa de Ted Adler.
+0FE4F|J.B. salió a la calle.
+0FE5D|J.B. llegó a los grandes almacenes donde está la Joyería Christie.
+0FE83|J.B. salió de Macy's.
+0FE97|J.B. llegó al hotel donde está el bar en el que trabaja Billy McDonald.
+0FEC3|J.B. salió del hotel.
+0FED5|J.B. llegó al club de Broadway donde Steinhart bebía la noche en que mataron a Sara.
+0FF0D|J.B. salió del M&M.
+0FF1C|J.B. fue al teatro de Broadway a ver a Howard Promotions.
+0FF49|J.B. salió del teatro.
+0FF5B|J.B. llegó a la biblioteca municipal.
+0FF71|J.B. salió de la biblioteca.
+0FF84|J.B. llegó a la editorial con la que firmó Michael Walker.
+0FFAB|J.B. salió de la editorial.
+0FFBE|J.B. estaba ante el gran edificio de la compañía de seguros.
+0FFE3|J.B. salió del edificio.
+0FFF1|J.B. fue a casa del matrimonio Holdman.
+10011|J.B. salió de casa de los Holdman.
+10028|J.B. llegó a la joyería donde trabajaba Sara.
+10048|J.B. salió de la tienda.
+10056|J.B. fue a casa del matrimonio Steinhart.
+10076|J.B. salió de casa de los Steinhart.
+1008E|J.B. llegó a la pequeña galería que lleva Vicky Holdman.
+100B8|La tienda estaba cerrada.
+100C8|J.B. salió de la tienda.
+100D6|Por fin, J.B. encontró el piso de Phoebe Collins.
+10103|J.B. salió del viejo edificio.
+1011A|No había nadie en la tienda y ella parecía aburrida.
+10136|Cindy estaba de mal humor.
+1014A|Cindy le sonrió a J.B., algo cortada.
+10165|¿Qué quiere de mí?
+10171|¿Qué pasa? ¿Por qué pone esa cara?
+10185|Señor Harold, ya no tengo nada más que contarle.
+1019C|Sí, soy Cindy Evans. ¿Y usted quién es? ¿Investiga lo de Sara...? J.B. Harold... qué nombre más raro.
+101DF|Ya ve cómo soy. Y mis padres: él, un cabezota que no entiende nada; ella, una fría que se largó y dejó a su hija cuando su marido la engañó.
+1023A|Si quiere saber de mí, investigue usted solo.
+10259|Voy a hacer las paces con papá. Yo también voy a madurar un poco.
+1027F|No hay nadie.
+10289|¡Oiga, no toque nada sin permiso!
+1029B|Lo siento, pero ese caso no tiene nada que ver conmigo.
+102B5|Yo no sé nada.
+102C3|¿Qué es eso?
+102D0|«Michael...». Ya no pudo decir nada más.
+102EA|¡Michael no mató a Sara!
+10300|«Bienvenido», dijo el dependiente al salir.
+10315|¿Otra vez usted?
+10321|La noche del 30 de diciembre estaba comiendo langosta. Mamá tiene un restaurante en el East Village. Sí, se llama Gazebo.
+10368|¡Es la verdad! ¡Estuve con Michael todo el rato!
+1038B|Lo de las joyas, pregúnteselo a papá.
+1039F|Pues mire, creo que me fui de casa porque oí que papá le había comprado un piso a una amante más joven que yo.
+103EC|Claro que tengo a alguien que me gusta. Pero eso a usted no le importa.
+10415|Necesito dinero para publicar la novela de Michael. Con dinero podría salir su libro. Pero mamá es una tacaña, y papá...
+1045B|Yo... quería dinero...
+10470|Así que es verdad que hay penas tan hondas que ni salen las lágrimas. Lo he sabido al morir Michael.
+104A8|Por cierto, ¿ha aparecido el Lamento Azul?
+104C2|No, no hay nada...
+104CF|Sí, la conocía. Habíamos hablado, pero a eso no se le llama amistad. Solo nos conocíamos de vista.
+10516|¿La hermana de Sara? No, nunca la he visto.
+10532|No conozco a esa persona.
+10547|Todos los padres son iguales. Papá también. Cree que si acabo los estudios y me caso con uno que trabaje en una buena empresa, todo irá bien. No entiende nada.
+105AA|Papá... odia a Michael.
+105BE|¿Cómo sabe usted de Michael? Ya, ha sido mamá. Por eso no se le puede pedir nada. Se hace la buena madre y traiciona a su hija tan tranquila.
+10615|Michael está muerto...
+10624|Es un guitarrista de rock. Aquí tengo discos suyos. ¿Es usted fan suyo?
+10653|Es la hermana de Michael. Aún no la conozco, pero dicen que trabaja en una boutique del West Side.
+10690|No lo sé.
+1069B|No lo sé.
+106A2|Larry es amigo de Michael.
+106B5|Esa va diciendo por ahí que es la novia de Ted Adler. Ha venido alguna vez a la tienda. Una mujer insoportable.
+10703|¿Pero qué dice usted?
+10712|Qué tipo más raro. Váyase.
+10721|No lo sé.
+10727|¿Y esto qué?
+10738|Era una mujer rubia de ojos azules.
+10752|Emily parecía inquieta.
+10766|Ella puso cara de fastidio.
+1077A|¿De qué quiere hablar?
+10785|Ya no tengo nada que hablar con usted.
+10799|Ya se lo he contado todo.
+107AA|Yo soy Emily Cassidy. ¿Qué quiere de mí? ¿Eh? ¿Quiere saber de Sara Shields...?
+107E4|¿De mí? Mis medidas son 90, 60, 90.
+10806|¿Por qué pregunta tanto por mí? Qué pesado.
+10825|Ya está bien, ¿no? Tengo mucho trabajo con las clases.
+10841|¿No ha venido a preguntarme algo?
+10858|Estamos en clase. Me molesta que dé vueltas por aquí.

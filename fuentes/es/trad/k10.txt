@@ -1,0 +1,121 @@
+# Banco 4 (2): Steinhart (fin), Dennis Holdman, Michael Walker, Jennifer Walker
+18481|Qué hombre más grosero. Fuera.
+1848E|¿Quieres que te echen a patadas?
+184A0|¿Qué es eso?
+184A9|¿Y qué?
+184B8|Tenía el pelo rubio y los ojos azules.
+184CB|Holdman estaba extrañamente tranquilo.
+184E5|¿Qué desea?
+184EE|¿Es algo especial?
+18501|Soy Dennis Holdman. Encantado.
+1851A|Si lo que sé le sirve, pregúnteme lo que quiera.
+18537|Señor Harold, se equivoca usted. Yo no he hecho nada.
+1855D|¿A quién llamo?
+1856B|Vicky se ha ido a casa de sus padres...
+1857F|Holdman no intentó detener a J.B.
+18598|Eso, perdone, pero no.
+185AA|Es un caso muy triste. Si aquel día yo hubiera ido a ver a Sara, quizá no habría pasado nada...
+185F2|¿Tienen ya alguna idea de quién fue?
+18604|Me han dicho que Sara llevaba una joya cara cuando la mataron. ¿La mataría el asesino por esa joya?
+18643|¿Downhill? ¿Qué sitio es ese? Primera noticia.
+1865F|No lo sé...
+18665|No tengo nada que contestar.
+18679|¿Cree que tengo algo que ver con ese caso...?
+1868F|Yo... no sé nada...
+186A0|Apareció Dennis Holdman.
+186B7|¿Esa noche? Una reunión del último trabajo del año se alargó mucho. Llegaría a casa pasada la 1 de la madrugada.
+186FC|Señor Harold, ¿duda de mi coartada? Por mucho que la investigue, saldrá lo mismo. Es perder el tiempo.
+18733|Me dijeron que David consiguió el Lamento Azul de un cliente como pago por una venta de acciones.
+1876C|Sara me pidió que le buscara un local donde trabajar tocando el piano, y pregunté a conocidos. El mensaje de ese día era la cita para la entrevista en un local que buscaba pianista.
+187CA|Regular.
+187DB|Sí, felizmente, gracias.
+187EA|...
+187EE|¿A qué viene eso de repente?
+187FC|...
+18804|¿Acciones...?
+1880A|...
+18810|Señor Harold, usted no es un simple investigador de seguros... ¿Eh? ¿Un detective de Liberty Town...? Ya veo.
+18852|Señor Harold, ¿usted... conocía a Sara?
+1886E|Nunca pensé que mataran a Sara. La muerte repentina de un conocido duele.
+18893|Habrá perdido a su única hermana. Estará muy triste.
+188BA|David y yo nos conocemos por dentro y por fuera. Somos amigos desde que llegué a esta ciudad.
+188FA|Desde aquello, Vicky está muy decaída. Normal: ver un cadáver delante de ti impresiona.
+1893D|El dueño de la joyería donde trabajaba Sara. Sara me dijo que no quería seguir trabajando allí.
+18973|No lo sé.
+18989|¿Qué le pasa a esa persona?
+1899A|No lo sé.
+189B2|¿De qué habla? No entiendo nada.
+189D0|¿Qué quiere que le cuente?
+189EA|Tenía el pelo rubio y los ojos marrones.
+189FE|El hombre miraba a J.B. con una sonrisa burlona.
+18A1A|Antes me hiciste unas preguntas muy groseras.
+18A32|¿Qué?
+18A38|Vaya, el señor J.B. Harold, que investiga el caso de Sara Shields. Qué curioso que haya llegado hasta mí.
+18A7C|Sí, soy un novelista novel de talento y con mucho futuro. Pronto saldrá mi primera novela.
+18AB6|Señor Harold, escribo novela negra. No me tome por tonto.
+18AD6|No hay nadie.
+18AE1|Me niego. ¿Trae orden de registro?
+18AF8|Sospecha siempre del menos sospechoso. Es la regla de oro de la investigación.
+18B17|Ja, ja, ja. Yo no soy el asesino.
+18B27|No lo sé.
+18B2C|...
+18B30|Qué interesante.
+18B3F|J.B. llamó a la puerta y salió un joven.
+18B5B|¿Qué?
+18B62|¿El 30 de diciembre? ¿Por qué tengo que contárselo a usted?
+18B87|Digamos que estaba en casa.
+18B99|¿El Lamento Azul? Es el color de los ojos de la doncella.
+18BB3|Sí, la novela se titula «Missing Night». Una obra magnífica. Igual que Black Mask hizo nacer a Chandler, la revista con mi primera obra pasará a la historia.
+18C13|A un escritor no puede faltarle el amor.
+18C2E|¿D-de qué habla?
+18C38|Sí, para publicar una novela hace falta dinero.
+18C57|¿Quién le ha mandado?
+18C68|Por cierto, señor Harold, si investiga lo de Sara Shields, habrá visto a un tal Billy McDonald, ¿no?
+18CB0|Esa mujer fue asesinada y empezó la historia... Vaya, así empieza mi novela.
+18CE2|Digamos que no lo sé.
+18CF5|Quién sabe.
+18CFC|Quién sabe...
+18D04|Un carca que no entiende a los jóvenes.
+18D1F|Ja, ja, ja, está loca por mí.
+18D35|El hombre frío que dejó a Sara.
+18D46|Es mi hermana.
+18D51|No lo sé.
+18D57|Billy es camarero del «Dead or Alive», el bar de un hotel de Broadway. En vez de investigarme a mí, vigile a ese hombre.
+18DA1|No lo sé.
+18DBA|Ja, ja, ¿así que era usted policía?
+18DD0|No pienso contestar.
+18DE4|Tenía el pelo rubio y los ojos marrones.
+18DF8|Se la veía decaída.
+18E08|¿Qué desea?
+18E16|¿En qué puedo ayudarle? Sí, la dueña de esta galería es Vicky Holdman. ¿Y usted es...?
+18E4A|Yo soy Jennifer Walker.
+18E5D|Esto... ¿Michael ha hecho algo?
+18E76|Estoy yo sola.
+18E81|Aquí no parecía haber nada.
+18E94|¿Qué pasa con ese caso?
+18EA6|¿Mi hermano ha hecho algo?
+18EB6|No lo sé.
+18EBA|...
+18EBE|¿De qué habla?
+18EC9|Michael...
+18ED8|Bienvenido. ¿Le gusta algo?
+18EF7|¿Algo más...?
+18F03|¿El 30 de diciembre? ¿Pasó algo ese día?
+18F1E|Desde ese día la galería cerraba, así que me fui al pueblo.
+18F3D|¿El Lamento Azul? ¿De qué habla?
+18F53|El sueño de Michael es publicar un libro algún día.
+18F6D|El dinero siempre hace falta.
+18F8A|Ahora que lo dice, a finales de año llamé a casa de la dueña por una exposición nueva, pero nunca estaba. Me vi en un apuro.
+18FD4|Esto... ¿Michael ha hecho algo?
+18FEB|No conozco a esa persona.
+18FF6|No lo sé.
+19000|El marido de la dueña. Un hombre rico.
+19016|La dueña de la galería. Antes venía mucho, pero últimamente casi nunca.
+19050|No lo sé.
+19056|Pues... yo no lo sé.
+19064|¿Conoce a Michael...? Es mi hermano.
+19081|No lo sé.
+19097|...No lo sé.
+1909F|No lo sé.
+190AF|¿De qué habla?
+190BE|No lo sé.

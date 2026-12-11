@@ -1,0 +1,121 @@
+# Banco 4 (4) y banco 3 (1): Jud, biblioteca, periódicos, bar Bless, acusaciones a Karen
+1A252|¡¿Que han matado a Michael Walker?! ¿Es verdad?
+1A26F|Entonces... hum, el caso se complica cada vez más.
+1A28B|¡¿Qué?! ¡¿Ahora ha muerto Billy?!
+1A2A4|El atropello de Billy McDonald tiene que estar relacionado con lo de Sara, se mire como se mire.
+1A2D2|Hola, J.B. Gracias por venir.
+1A2E3|Aún no sabemos cómo consiguió David Steinhart esta joya.
+1A310|Así que esa joya tenía una historia oculta...
+1A325|J.B., parece que el misterio se va aclarando.
+1A33C|«Esta es la foto de la que te hablé». Jud le dio a J.B. una foto rota.
+1A363|No sé si el hombre de esta foto es el asesino.
+1A384|El edificio de Heartsafe, que nos encargó el trabajo, está en la Quinta Avenida con la calle 48 Oeste. Ya les he hablado de ti; ve a ver a Stephen Harris, el encargado.
+1A3E1|Este seguro de robo me huele a delito preparado.
+1A407|J.B., en el piso de al lado de Sara vive una chica, Annie Davis. Quizá sepa algo de los hombres de Sara. Trabaja en «Too Good», una tienda de regalos de SoHo. ¿Vas a verla?
+1A474|Si investigamos a los hombres de Sara, quizá aparezca alguien inesperado.
+1A4A4|Pues mira, J.B., contra lo que pensaba, a la Steinhart Company no le va nada mal.
+1A4E0|Detrás de un crimen siempre hay dinero. ¿También será dinero el móvil de este caso?
+1A50A|¿Publicar una novela también cuesta dinero?
+1A521|Yo de música no entiendo.
+1A539|¿De verdad le haría chantaje Michael Walker a Karen?
+1A560|¿Con quién se veía Billy?
+1A578|¿Sabría Sara que estaba enferma?
+1A594|Entonces ese tal Collins murió por culpa de esas acciones.
+1A5BB|Bill Robbins... vaya nombre del pasado.
+1A5E4|No, de momento nada.
+1A5F6|J.B., ha llamado Charlie Willis, de la biblioteca: en los anuncios de empleo de «Zoice», un periódico de Greenwich Village del año pasado, salió un anuncio que puso Sara Shields.
+1A65D|Tenemos muy pocos datos sobre Sara.
+1A677|Parece que esa Sara tenía éxito con los hombres.
+1A692|La hermana de Sara. Parece que colecciona joyas.
+1A6AB|J.B., ¿de verdad estaba en casa cuando mataron a Sara?
+1A6CE|Así que Sara conocía su pasado.
+1A6E3|J.B., ese hombre es de cuidado.
+1A6F5|Su coartada también es dudosa.
+1A706|En el caso de las acciones falsas parece estar la clave.
+1A720|A ese aún no lo he visto.
+1A736|Este también podría ser el hombre de la foto de Sara.
+1A759|Ella encontró el cadáver de Sara, pero habla de forma poco natural.
+1A77E|J.B., que Vicky no se lleve bien con su marido Dennis... hum, ahí hay algo.
+1A7B1|J.B., Vicky quería que Dennis la quisiera. Eso creo yo.
+1A7D6|El dueño de la joyería donde trabajaba Sara. Parece que también trata a Karen.
+1A7FA|La coartada de Evans también huele mal.
+1A812|Los padres son todos iguales: quieren a sus hijas con toda el alma, pero no saben demostrarlo.
+1A84A|Parece una señorita mimada y caprichosa. Las chicas de hoy...
+1A87D|A esa edad, una chica prefiere al novio antes que al padre, ¿eh?
+1A8A7|Parece que este también tiene que ver con el caso.
+1A8BF|Hay hombres así: se creen que todas las mujeres harán lo que ellos quieran.
+1A8F1|Han matado a un sospechoso importante...
+1A904|Hay que averiguar qué relación tenía este músico con Sara.
+1A92D|Sí, este también es sospechoso.
+1A93B|La noche en que no vio a Ted, ¿con quién se vería Sara?
+1A95E|La hermana de Michael Walker. ¿Sabrá algo?
+1A983|¿No te parece que esta chica protege demasiado a su hermano?
+1A99E|Pobrecilla.
+1A9A7|Esa clase de madre es capaz de todo por su hijo.
+1A9CE|Esa madre es sospechosa...
+1A9DE|¿Fue ella quien separó a Sara y a Ted?
+1A9F3|Maleantes que ganan dinero fácil con drogas para ligar hay muchos. Pero ¿por qué mencionó Michael Walker a este hombre? Hum, no lo entiendo.
+1AA4A|J.B., este es muy sospechoso.
+1AA5C|¿Por qué matarían a Billy?
+1AA70|Vaya, ¿ese hombre es policía?
+1AA80|J.B., ese hombre es sospechoso. ¿De verdad es policía?
+1AA9D|J.B., parece que quien contrató a ese detective fue Steinhart.
+1AAC0|Parece tímido, pero ¿no sabrá algo?
+1AADF|Esto huele mal.
+1AAEA|Este hombre no sirve para actor.
+1AAFD|Así que esta mujer se peleaba con Sara por Ted Adler.
+1AB1D|Esa chica oculta algo.
+1AB2B|¿Así que trabajaba para la madre de Ted?
+1AB41|Aún no sabemos nada. No se puede decir.
+1AB5B|J.B., ¿es auténtico? ¡Que haya salido de la oficina de Steinhart!
+1AB86|Lo que pensaba: era falso...
+1AB99|J.B., busca a alguien que conozca la historia del Lamento Azul.
+1ABBD|¿Por qué le prestaría Sara este disco a Annie Davis?
+1ABE4|Si es del asesino, es una prueba importante...
+1AC05|J.B., ¿has averiguado de quién es?
+1AC19|Si lo escondía al fondo de un archivador, no querría que lo encontraran.
+1AC4D|Que ese policía te diera esta prueba... Es muy raro.
+1AC6C|J.B., ¿será auténtico este recibo?
+1AC89|Pintalabios en el lugar del crimen...
+1AC99|¿Se le caería al asesino?
+1ACB0|J.B., ¿qué significa este billete de trasbordo?
+1ACCB|J.B., podemos pensar que ese día Sara se encontró con alguien de camino al trabajo y no cogió el otro autobús.
+1AD02|Un anillo de zafiro...
+1AD0E|¿Por qué tenía Dennis Holdman el anillo de Cindy...?
+1AD31|¿Quién le regalaría esta pulsera a Sara?
+1AD57|Parece que delitos así no dejan de aumentar.
+1AD76|¿Dennis Holdman conocía a Sara de antes...?
+1AD95|¿Sara querría a Dennis?
+1ADAC|Si lo marcó, ¿qué significaría?
+1ADCF|¿Ese día fue la redada de Hacienda?
+1ADE8|Una novela cuya protagonista se llama Sara. J.B., ¿no te parece demasiada casualidad?
+1AE1E|¿Esto es de Dennis Holdman?
+1AE38|Sara estaba enferma...
+1AE52|Esta foto es la pista que nos queda.
+1AE69|Habría que mirar el grupo sanguíneo, pero si esta sangre es de Sara, es una prueba importante.
+1AEA8|¿Sabría Sara que estas acciones se cambiaron por el Lamento Azul?
+1AED2|J.B. fue a ver a Charlie Willis.
+1AEE6|Señor Harold, ¿qué quiere buscar?
+1AEF7|Señor Harold, no sé qué buscar.
+1AF10|-- Anuncios -- Sara Shields: «A quien conozca a Peggy Collins y a su hija Phoebe Collins: espero noticias. Díganme dónde viven».
+1AF69|-- Respuesta -- «Las Collins viven en un piso de la calle 115 Este. Para más detalles, diríjanse a...».
+1AFA5|Hallado el cadáver de un joven en Central Park.
+1AFC1|La víctima es Michael Walker (25 años). Murió de un disparo.
+1AFE7|Atropello con fuga ante el Lincoln Center. La víctima murió en el acto.
+1B006|La víctima es Billy McDonald (25 años). Según un testigo, un coche aceleró de golpe y fue a por él. Además, había tomado LSD.
+1B088|J.B. le pidió al encargado otro bourbon.
+1B0A6|J.B. se sentó en la barra del bar irlandés.
+1B0C4|E-eso es...
+1B0CD|Cuando fui al cuarto de Sara, ya era una imitación...
+1B0FE|¡N-no lo sé!
+1B106|Eso es mi...
+1B129|Eso...
+1B13E|¡El hombre de esa foto no es David!
+1B156|¡Ah...!
+1B15C|Eso... es sangre de Sara...
+1B16F|¿Qué se supone que sé yo?
+1B184|Yo...
+1B18D|Qué cosas dice. No escondo nada.
+1B1A7|Lo que yo hiciera en el pasado...
+1B1BB|¿Qué se supone que vi yo?
+1B1CE|Sara...

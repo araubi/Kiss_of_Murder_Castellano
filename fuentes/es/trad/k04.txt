@@ -1,0 +1,111 @@
+# Banco 1 (3) y banco 2 (1)
+12836|J.B. se fijó en el calendario de la mesa. Aún seguía en diciembre del año pasado.
+1286B|No parecía haber nada raro.
+12881|J.B. cogió el calendario.
+12894|No parecía haber nada raro.
+128AD|J.B. revisó con cuidado un montón de papeles de acciones. Debajo brillaba algo: era un pendiente precioso.
+128F3|Ya no parecía haber nada que sirviera de prueba.
+1290C|J.B. cogió el pendiente.
+1291E|A J.B. se le ocurrió mirar en la maceta de la sala de visitas. ¡En la tierra había escondida una joya azul brillante!
+12962|No encontró nada más.
+12973|J.B. se guardó la joya azul en el bolsillo.
+12988|J.B. registró la mesa de Holdman, pero no encontró ninguna pista del caso.
+129BB|No había nada especial.
+129CA|J.B. revisó los papeles con cuidado, pero no encontró nada que tuviera que ver con el caso.
+129FE|J.B. miró en la taquilla de Holdman, en un rincón de la oficina. En el bolsillo de la chaqueta colgada encontró el estuche de un anillo.
+12A46|No encontró nada especial.
+12A56|J.B. se guardó el anillo en el bolsillo.
+12A69|J.B. registró con cuidado alrededor de la cama. Debajo había caído un botón de camisa.
+12A9B|No encontró nada.
+12AA8|J.B. se guardó el botón en el bolsillo.
+12ABB|J.B. abrió el primer cajón de la mesita. Dentro había un billete de autobús.
+12AED|No parecía haber nada especial.
+12AFE|J.B. cogió el billete de autobús.
+12B11|Ya habían limpiado tras el crimen: no había nada en el suelo.
+12B2E|J.B. registró todos los armarios del cuarto. En la cómoda junto a la cama encontró una cajita azul con una pulsera dentro.
+12B7F|No había nada.
+12B85|No parecía haber nada en el armario.
+12B99|J.B. cogió la caja.
+12BA7|No había nada que sirviera de pista.
+12BC4|El joven tenía el pelo castaño y los ojos de un gris profundo.
+12BE3|Ted parecía estar pensando en algo.
+12C06|No tengo ganas de hablar con usted.
+12C15|¿Qué quiere preguntarme?
+12C25|Yo soy Ted Adler. ¿Y usted...? ¿Un detective de Liberty Town...? ¿No será J.B. Harold...?
+12C63|Desde que tengo memoria, la música estuvo a mi lado. En casa siempre sonaba el piano de mi padre... Era natural que eligiera este camino.
+12CC5|Lo siento, ahora no tengo ganas de hablar con nadie.
+12CDD|J.B. dijo que quería hablar con la madre de Ted.
+12CF5|Por mucho que registre este cuarto, no va a encontrar nada.
+12D13|Lo siento, no quiero hablar de Sara con nadie más.
+12D2E|Ya le dije que no quiero hablar de Sara.
+12D45|...Qué absurdo. Matar a Sara por una joya. Esta ciudad está loca...
+12D7A|No lo entiendo...
+12D88|No me interesa esa historia.
+12D98|No lo sé. No tengo nada que ver con ese caso.
+12DB2|Apareció Ted Adler.
+12DC3|El 30 de diciembre... me reuní con Howard, mi representante, en la oficina... y luego me fui a casa sin pasar por ningún sitio.
+12E03|Me molesta que la gente husmee en mi vida privada. Soy libre y no quiero que nadie me ate.
+12E3C|No lo sé.
+12E45|¿Y eso qué tiene que ver con la muerte de Sara?
+12E66|No tengo por qué contarle cómo era nuestra relación.
+12E95|La quería de verdad. Nunca había querido tanto a nadie.
+12EC9|Si ya está satisfecho, márchese.
+12EE5|Sara... era una mujer que no pedía nada.
+12EF9|Sara se fue... alejando de mí.
+12F0D|¿La hermana de Sara? No la conozco.
+12F26|No conozco a esa persona.
+12F36|Ya está bien, ¿no? Déjeme en paz de una vez.
+12F54|Ni siquiera sabía dónde trabajaba Sara...
+12F75|No lo sé.
+12F7B|No me suena ese nombre.
+12F87|No lo sé.
+12F8D|Mi madre me quiere. Pero, visto desde fuera, quizá sea un cariño enfermizo.
+12FC2|Mi madre me carga con todos sus sueños. Me ahoga.
+12FEC|No conozco a ese hombre.
+12FF8|No conozco a ese hombre.
+13004|Es un actor de mi misma agencia.
+1301A|Ahora no tengo nada que ver con ella.
+13030|No le perdono lo que hizo. Rompió la confianza entre Sara y yo.
+13061|¿Me trata de culpable sin escucharme?
+13074|No tengo por qué contestarle.
+13088|¿Qué quiere que le diga enseñándome esto?
+130A9|Iris parecía algo inquieta.
+130C2|Iris Adler estaba abatida.
+130D7|¿Qué quiere?
+130DE|¿Q-qué quiere?
+130E8|Ya se lo he contado todo. No me acose más.
+13106|Soy Iris Adler, la madre de Ted. Si quiere entrevistar a Ted, antes tiene que pasar por mí.
+13148|¿Eh? ¡¿No es usted periodista?! ¿J.B. Harold? Me da igual su nombre. ¿A qué ha venido? ¿Que investiga la muerte de Sara Shields...?
+131AD|¿Pero qué se ha creído? ¿Qué le parece sospechoso de mí?
+131CA|¿Qué más quiere saber?
+131DC|J.B. dijo que quería ver a Ted Adler.
+131F6|Señor Harold, Ted se ha ido de casa...
+13209|Me niego.
+13215|Ese caso no tiene nada que ver conmigo, ni mucho menos con Ted.
+13237|Lo siento por la víctima, pero no tengo nada que contarle.
+1325A|Yo no sé nada.
+13274|J.B. dijo que era periodista y le dejaron entrar en la casa.
+13292|«Usted otra vez...». Salió Iris Adler.
+132AE|¿Aún sigue aquí? Váyase de una vez.
+132C5|Le he dicho la verdad.
+132D8|¿La noche del 30 de diciembre? Aquí, por supuesto. Ted estaba conmigo.
+13303|¿De qué sospecha usted?
+13318|¿Es el título de un disco?
+13329|El nuevo álbum de Ted está teniendo muy buenas críticas.
+13348|Salir con una chica así no le convenía a Ted.
+13378|No, nada...
+13382|¿No será usted policía?
+1339C|Una de las fans que perseguían a Ted. Le molestaba muchísimo.
+133CA|¡Ted no iba en serio con una chica así!
+133EB|No lo sé.
+13408|¿Cómo? ¡¿Que la han matado?!
+1341B|Ted es un chico con talento. Estoy segura de que será un músico famoso en todo el mundo.
+1344E|¡Ted no ha hecho nada!
+13460|No lo sé.
+13468|No lo sé.
+13472|Es un actor joven de Howard Promotions, como Ted.
+1349A|Una fan que perseguía a Ted.
+134AD|Yo no le he pedido nada a Emily.
+134CC|¿Pero qué dice?
+134D7|Qué hombre más grosero. Váyase.
+134ED|¿Qué quiere que le diga enseñándome esto?

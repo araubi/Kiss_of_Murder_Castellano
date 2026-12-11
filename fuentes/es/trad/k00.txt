@@ -1,0 +1,230 @@
+# Menús, personas, lugares, objetos, temas y pantallas fijas
+04C41|Salir a investigar
+04C49|Hablar con Jud
+04C50|Hablar con Jane
+04C58|Datos de implicados
+04C62|Datos de las pruebas
+04C6C|Hablar de implicados
+04C76|Hablar de pruebas
+04C80|Hablar de la pista
+04C89|Resolver el caso
+04C92|¿Por qué lo hizo?
+04C9A|¿Cómo lo hizo?
+04CA2|¿Qué pasó en verdad?
+04CAA|Ir a otro sitio
+04CAF|Entrar
+04CB4|Ir a la oficina
+04CBF|Ir al bar Bless
+04CC9|Descansar
+04CCE|Seguir investigando
+04CD3|Preguntar por ahí
+04CDB|Preguntar en otro
+04CE5|Ir a otro barrio
+04CED|Buscar en periódicos
+04CF8|Preguntar por pistas
+04D01|Observarlo
+04D0D|Escuchar
+04D12|Salir
+04D18|Preguntar por él
+04D22|Por los implicados
+04D2C|Por el caso
+04D35|Enseñar una prueba
+04D3E|Llamar a otro
+04D46|Registrar el cuarto
+04D4F|Llamar a alguien
+04D56|Buscar pruebas
+04D5D|Coger algo
+04D64|Acorralar
+04D6B|Mostrarle la prueba
+04D76|Datos del caso
+04D7F|Hablar del caso
+04D88|Escuchar
+04D8D|Sara Shields
+04D95|Karen Steinhart
+04DA1|David Steinhart
+04DAE|Dennis Holdman
+04DB9|Vicky Holdman
+04DC5|Clark Evans
+04DCF|Cindy Evans
+04DD9|Michael Walker
+04DE4|Ted Adler
+04DED|Jennifer Walker
+04DFA|Iris Adler
+04E04|Billy McDonald
+04E0F|Warren Spencer
+04E1B|Larry Jones
+04E25|Emily Cassidy
+04E30|Carol Jackson
+04E3B|Deborah Jackson
+04E45|Frank Howard
+04E4F|Scott Lerner
+04E59|Annie Davis
+04E62|Ronald Myers
+04E6D|Phoebe Collins
+04E79|Peggy Collins
+04E82|Steven Harris
+04E8D|Roy Baker
+04E95|Lois Ryans Jr.
+04EA4|Betty Jansen
+04EAE|Tom Mancini
+04EB7|Lisa Francis
+04EC0|Max Ryall
+04ECA|Joan Ford
+04ED4|Patty Lee
+04EDB|Charlie Willis
+04EE6|Eddie Kahn
+04EEE|Thomas Smith
+04EF6|Ron Truman
+04EFF|Jud Gregory
+04F09|Jane Gregory
+04F14|Catherine White
+04F1F|Bill Robbins
+04F27|Wall Street
+04F2E|Chinatown
+04F36|SoHo
+04F3B|Greenwich Village
+04F45|East Village
+04F4E|Broadway
+04F56|Quinta Avenida
+04F5B|East Side
+04F63|West Side
+04F6B|Harlem
+04F70|Banco de NY
+04F7A|Steinhart Company
+04F88|Oficina de Holdman
+04F94|Restaurante Seiki
+04F9A|Baker y Cía.
+04FA2|Pineapple
+04FA9|Casa de Walker
+04FB4|Too Good
+04FBC|Casa de Sara
+04FC4|Discos Bleecker
+04FCE|Teatro Lala
+04FD6|Gazebo
+04FDA|Casa de Adler
+04FE2|Macy's
+04FE8|Dead or Alive
+04FF4|M&M
+04FF8|Teatro de Broadway
+05003|Biblioteca
+0500A|New York Magazine
+05017|Heartsafe
+0501E|Casa de Holdman
+05028|Joyería Christie
+05034|Casa de Steinhart
+0503F|BB 96
+05046|Casa de Collins
+05050|Oficina de Jud
+05058|Bar Bless
+0505F|Cama
+05063|Mesa
+05066|Suelo
+05069|Armario
+0506D|Otros
+05071|Cama
+05075|Mesa
+05078|Suelo
+0507B|Armario
+0507F|Otros
+05083|Cama
+05087|Mesa
+0508A|Suelo
+0508D|Armario
+05091|Otros
+05095|Mesa
+05098|Silla
+0509C|Archivador
+050A3|Otros
+050A7|Mesa
+050AA|Silla
+050AE|Archivador
+050B5|Otros
+050B9|Lamento Azul
+050C0|Disco
+050C5|Botón de camisa
+050CD|Pendiente
+050D3|Recibo
+050D8|Cartera
+050DC|Pintalabios
+050E0|Billete de bus
+050E7|Anillo
+050EB|Pulsera
+050F2|Tarjeta de crédito
+050FB|Carta
+050FF|Calendario
+05105|Manuscrito
+05109|Corbata
+0510E|Informe médico
+05113|(sin usar)
+05117|Fotografía
+0511B|Pañuelo
+05120|Acciones
+05124|Muerte de Sara
+05131|Robo del Lamento
+0513D|Ataque en Downhill
+05149|Muerte de Walker
+05158|Muerte de McDonald
+05165|El 30 de diciembre
+05171|El Lamento Azul
+0517C|El mensaje
+05184|El hallazgo
+0518C|El seguro de robo
+05196|La fotografía
+0519E|Cómo va la empresa
+051A8|Sara en el trabajo
+051B1|Hombres de Sara
+051BA|Su matrimonio
+051C4|Su divorcio
+051CC|Por qué se fue
+051D4|Su novio
+051DC|La novela
+051E7|Su trabajo
+051EF|La investigación
+051F9|Las pruebas
+05201|Por qué contrató
+0520D|Muerte del hermano
+05217|Muerte de su novio
+05222|La Navidad
+0522C|Sus deudas
+05234|La grabación
+05240|Acciones falsas
+0524A|Enfermedad de Sara
+05255|Relación con Sara
+0525D|Por qué se oponía
+05267|El regalo
+05271|El chantaje
+0527B|Por qué llamó
+05285|Su cita secreta
+05290|El sueño de oro
+05298|Su fortuna
+052A0|El tatuaje
+052A8|¿Algo más?
+052B2|¿Qué sabe usted?
+052BD|¿Qué oculta?
+052C7|¿Qué vio?
+052D1|¿Quién lo encargó?
+052DB|¿A quién protege?
+052E5|¿Qué hizo usted?
+052EF|¿Qué buscaba?
+052FA|¿Y la verdad?
+05305|Sin identificar
+0530C|Anuncios de empleo
+05317|Nota: Central Park
+05324|Nota: Lincoln C.
+05332|   DISK
+0533A|   S-RAM
+05343|  FICHERO 1
+0534C|  FICHERO 2
+05357|Análisis del caso
+05361|Señalar culpable
+0536B|Guardar el caso
+06BCC|¡¡ MANDO !!
+06BD9|1: Ratón
+06BDF|2: Teclado/joy A
+06BEF|3: Teclado/joy B
+08564|-- DESCANSO --
+086E4|Información
+086EA|Relaciones
+086F0|Pistas
+086F6|Visitas
+086FB|Progreso

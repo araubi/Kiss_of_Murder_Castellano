@@ -1,0 +1,121 @@
+# Banco 2 (5) y banco 4 (1): Harris, Betty Jansen, casa de Holdman, David Steinhart
+17599|Parece que la investigación de la policía no avanza nada.
+175B5|¿El móvil del asesinato sería robar el Lamento Azul?
+175D5|¿Qué caso?
+175E2|No lo sé.
+175EE|La víctima era la cuñada de Steinhart, ¿no?
+1760F|Él ya estuvo metido en un fraude a un seguro de daños. Está en la lista negra de las aseguradoras: es alguien de cuidado.
+17651|Dicen que su mujer también está loca por las joyas.
+17672|No lo sé.
+17688|J.B. se reunió con Stephen Harris.
+1769C|Hola, señor Harold.
+176A5|Desde ese día tenía vacaciones de fin de año, pero con este caso se me han ido al garete.
+176DC|Es un zafiro en bruto, bastante grande. Steinhart lo aseguró por un millón de dólares.
+17715|A alguien así nunca se le debe hacer un seguro, pero un empleado nuevo, por sumar contratos, se lo firmó sin comprobar los datos.
+17779|«Por cierto, señor Harold, mire esto. Cada vez hay más delitos así; las aseguradoras no damos abasto». Harris le dio a J.B. una tarjeta de crédito.
+177DB|¿Ha averiguado algo?
+177EA|En fin, me alegro de verle. En una ciudad con tanto crimen no se puede contar con la policía. Y me han dicho que el señor Gregory anda mal de la espalda. Cuento con usted.
+17850|J.B. sacó la joya azul del bolsillo, pero, sin saber por qué, no quiso enseñársela a Harris y la guardó.
+1788B|Yo no lo sé.
+178A8|Está bien hecha, ¿verdad? Pues es una tarjeta falsa. Con ella engañaron a una tienda de Broadway que llevo yo.
+178F0|Pues no lo sé.
+1790B|Era una mujer de carácter fuerte.
+17922|¿Quiere saber de Sara? Sí, soy Betty Jansen. Muy bien, le contaré lo que sé.
+1795D|¿Aún quiere preguntar algo?
+17972|El presidente está dentro.
+17982|Pregúntele al presidente. Yo no puedo contestar.
+17999|Qué problema. Que una empleada de joyería muera en un atraco a joyas... Somos el hazmerreír.
+179D1|¿Será verdad eso?
+179E1|¿De qué habla? No lo sé.
+179EE|Dicen que mataron al novio de Cindy. Ya me temía yo que pasaría algo así. Que quede entre nosotros: el día antes, el presidente discutió con ese hombre...
+17A55|¿De qué habla?
+17A63|¿Qué desea?
+17A6C|Se creía un poco por ser guapa. La verdad, trabajar con ella no me hacía mucha gracia.
+17AB6|Las apariencias engañan, de verdad. Un hombre como el presidente se encaprichó de una jovencita y su mujer lo dejó.
+17AFD|Es la hija única del presidente, una niña mimada y rebelde. Me han dicho que trabaja en «Bleecker Records», en Greenwich Village.
+17B4C|Es buena clienta, pero se le nota a la legua que no es de buena cuna.
+17B7B|Vino recomendada por la hermana de Sara. Dicen que es riquísima, pero no me compró nada. Los ricos serán tacaños. Por cierto, no le quitaba ojo a Sara.
+17BEC|Es el hombre del que está colada la hija del presidente.
+17C02|¿Será el hombre que vino una vez preguntando por Sara?
+17C2F|En la tienda había una dependienta.
+17C40|Ese día Sara libraba.
+17C54|¿De verdad existía esa joya?
+17C6D|Le iba bastante bien, ¿no?
+17C83|Con los clientes hombres tenía buena fama.
+17CA2|Oiga, la hija del presidente, Cindy, se llevaba bastante bien con Sara. Si le pregunta a ella, quizá sepa algo.
+17CF0|¿Esto es el Lamento Azul?
+17D01|No es mío.
+17D0D|Esto lo he visto antes. Sí, es el pendiente de la amiga de la hermana de Sara.
+17D3F|No lo sé.
+17D5C|Fue antes de Navidad. Iba a entrar en el vestuario y Sara salió corriendo. Y en la papelera estaba esto. Seguro que el hombre de la foto la había dejado.
+17DC3|No lo sé.
+17DCB|En este cuarto no había cama.
+17DDC|J.B. abrió el cajón de la mesa de Holdman. Dentro había una carta.
+17E06|Ya no había nada más.
+17E14|J.B. miró el remitente de la carta. Era... J.B. cogió la carta.
+17E46|No había nada en el suelo.
+17E56|J.B. abrió el armario del rincón. Había muchos trajes y abrigos, pero su mirada se detuvo en una corbata.
+17EA3|No había nada más que coger.
+17EB8|Esto es... J.B. cogió la corbata.
+17ECB|En la estantería había muchos libros. J.B. los miró despacio, pero no encontró ninguna pista.
+17F06|J.B. registró el dormitorio del matrimonio. Entre la colcha había un pañuelo de encaje teñido de sangre.
+17F50|No encontró nada.
+17F5D|J.B. se guardó el pañuelo en el bolsillo de la chaqueta.
+17F75|J.B. no encontró nada.
+17F88|J.B. registró el suelo palmo a palmo, pero no encontró nada.
+17FAA|J.B. registró todos los armarios del dormitorio, pero no encontró nada que sirviera de pista.
+17FE8|J.B. registró el cuarto por todas partes, pero no apareció nada.
+1800B|El hombre tenía el pelo negro y los ojos azules.
+18022|Steinhart tenía, se mirara como se mirara, cara de malo.
+18043|Otra vez tú...
+1804E|Márchate. No tengo nada que hablar contigo.
+18067|¿Qué más quieres saber?
+1807C|¿J.B. Harold, eh? ¿Eres el perro del vejete ese?
+1809D|Cuando hice el seguro con Heartsafe respondí a todo lo necesario.
+180C1|¿No pensarás que el asesino soy yo?
+180E1|Ya no tengo nada que hablar contigo.
+180F0|¡Eh!
+180F5|Karen dice que no quiere hablar contigo.
+18109|Haz lo que quieras.
+18111|Me niego.
+18117|Lo que quiero es que atrapen pronto al que mató a Sara.
+18136|En mi familia nadie tiene que ver con delitos.
+1814F|La víctima de ese caso soy yo.
+1815F|¡Págame el seguro de una vez!
+1816E|¿Qué tiene que ver eso con este caso?
+18189|No lo sé...
+18192|No pienso contarte nada.
+181A2|¿Sospechas de mí? Pues si tanto sospechas, registra la casa o lo que quieras.
+181CB|¿De qué hablas? Yo no sé nada.
+181DE|Apareció Steinhart.
+181EE|¿Qué?
+181F5|Ya te dije que estaba bebiendo con un cliente.
+18208|Qué pesado. No tienes por qué sospechar de mí.
+18220|Era lo que más me gustaba de todo lo que tengo.
+18240|Qué hombre más pesado.
+1824A|Heartsafe es una aseguradora horrible. Que me paguen ya.
+1826A|¿Qué tiene que ver eso con pagar el seguro?
+18284|Lo de un matrimonio no se le cuenta a extraños.
+1829D|Karen es una buena esposa. No tengo queja.
+182AF|Pues no sé de qué hablas. No tengo ni idea.
+182CB|E-eso es...
+182D8|¡N-no lo sé! ¡E-eso no...!
+182ED|Esa mirada tuya no es de cualquiera. Parece que tú y yo no vamos a congeniar.
+1831A|Tú también eres de lo más pesado.
+1832B|Era una chica de carácter totalmente opuesto al de Karen.
+18344|Karen tiene mucho genio.
+18356|¿Insinúas que Karen ha hecho algo?
+1836B|Yo no podría vivir como él. Ha elegido otro camino.
+18391|Dennis... no, nada...
+1839E|Hace poco que no la veo. No me cae bien.
+183C6|Quien pidió ver el Lamento Azul fue un cliente de la joyería de ese Evans.
+183FC|¿La hija de Evans? Nunca la he visto.
+18412|No conozco a ese hombre...
+18424|No lo sé.
+1842C|¿De quién hablas?
+18437|Te he dicho que no lo sé.
+18446|No lo sé.
+1844F|¿Y qué pasa con ese hombre?
+18460|No lo sé...
+18469|No lo sé.
+1846F|No lo sé.

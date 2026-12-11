@@ -1,0 +1,121 @@
+# Banco 2 (4): Vicky (fin), Clark Evans, Scott Larner, Phoebe Collins y su madre, Harris
+164E2|¿A qué viene eso de repente?
+164F5|¿De qué habla?
+16502|¿Y qué pasa con eso?
+16511|Eso no es mío.
+16526|El hombre tenía los ojos grises y la mirada dura.
+16549|Señor Harold, creo que ya le he contado todo lo que podía.
+16566|J.B. decidió apretarle las tuercas a Evans de golpe.
+1657F|Señor Harold, ya se lo he contado todo.
+16596|Yo soy Evans. ¿Quiere saber de Sara Shields? ¿Y usted es...? Vaya, el señor J.B. Harold, de Liberty Town...
+165EE|Lo que pregunte de mí no tendrá nada que ver con el caso de Sara...
+16616|Señor Harold, ¿qué es lo que quiere saber?
+16630|Señor Harold, este asunto me ha hecho pensar mucho. Cindy se ha hecho mujer sin que me diera cuenta.
+16671|¿Quiere preguntar algo a mis empleados?
+16689|Esto es una tienda. Le ruego que no registre por su cuenta.
+166AA|Que una empleada mía sea víctima de un asesinato es un problema. En este negocio la confianza lo es todo. Hasta hay clientes que no paran de husmear en el caso.
+1670F|Ya se lo dije a la policía: yo no sabía nada de que Sara hubiera quedado en enseñar esa joya a un cliente.
+16752|Por favor, no hable de esas cosas en voz alta en la tienda.
+16773|Pues yo no sé nada.
+16782|Señor Harold, ese caso no tiene nada que ver con esta tienda.
+167A0|Ya está bien. Basta. Haga el favor de marcharse.
+167C3|No tengo nada que contarle.
+167DE|Apareció Clark Evans.
+167F0|¿El 30 de diciembre...? Por la noche estuve en la tienda. Acabé el trabajo y llegué a casa pasadas las 11, creo.
+16831|Lo que yo haga y dónde no es asunto suyo.
+1685C|De verdad, Sara no me dijo nada.
+16877|Trabajaba bastante bien. Eso sí, hablaba poco y era un poco seca.
+168AE|Pues no sé. Yo no me meto en la vida privada de mis empleados.
+168CE|A los dos nos faltó poner de nuestra parte.
+168E6|Va bien, gracias. A finales de año abrimos una sucursal en Macy's, en Broadway. Sí, en el rincón del fondo de la planta baja.
+1692D|Pues no noté nada raro...
+1694D|No quiero que me busquen las vueltas, así que colaboraré. Pero no vaya contando chismes de la tienda, se lo ruego.
+1699C|Mi hija... no, nada...
+169B1|Una chica normal. No tenía nada de particular.
+169D4|El señor Steinhart es buen cliente. Aunque, desde lo de Sara, no ha vuelto por aquí.
+16A0D|Lo siento, nunca lo he visto.
+16A27|No lo sé.
+16A2E|Es amiga de la señora Steinhart. Ha venido alguna vez. Una señora elegante y encantadora.
+16A6A|¿Le pasa algo a mi hija?
+16A78|A Cindy la están engañando.
+16A89|N-no lo sé.
+16A90|Uf...
+16A96|No lo sé.
+16AA0|No lo sé.
+16AC0|Pero ¿de qué habla?
+16AD4|¿Y qué pasa con esto?
+16AED|Sobre la mesa del editor se amontonaban los manuscritos.
+16B0D|¿Quiere saber de Michael Walker? Soy Scott Larner, su editor. Así que es usted el señor J.B. Harold.
+16B56|¿Algo más?
+16B63|No parecía haber nadie más a quien preguntar.
+16B76|J.B. no creía que fuera a encontrar pruebas aquí.
+16B90|¿Sara Shields? ¿Un asesinato? Me suena de algo...
+16BAF|Vaya, ¿y además hubo un robo de joyas?
+16BCF|No lo sé.
+16BD6|Sorprendido es poco. Que lo maten así... Estoy hundido.
+16C03|No, no lo sé.
+16C0E|No, no lo sé. Pero... creo que la protagonista de la novela de Michael Walker se llamaba Sara.
+16C50|Sí, íbamos a publicarle el libro. Nunca pensé que su primera novela fuera a ser la última. No sé qué decir: estoy de piedra.
+16CB0|Es la mujer de Michael Walker. Si este libro ha llegado a publicarse, ha sido gracias al empeño de ella.
+16CFD|Pues no, no lo sé.
+16D0A|Ese vino a finales de año y se puso a pelear con Michael. Que si engañaba a su hija... Tuve que meterme en medio. Menudo escándalo.
+16D76|J.B. se reunió con el editor de Michael Walker.
+16D95|Hola, señor Harold.
+16D9E|Desde ese día me fui de vacaciones con mi familia. Como siempre estoy tan liado, una vez al año me toca cumplir en casa.
+16DED|Una heroína sin dinero encuentra al hombre que la violó en el pasado e intenta sacarle dinero, pero acaba asesinada. Una novela de misterio muy emocionante.
+16E51|«Señor Harold, ¿quiere leer el manuscrito? Quizá le sirva». Scott Larner le dio a J.B. una copia del manuscrito de Michael Walker.
+16EAD|Por cierto, ¿no será usted el hijo del inspector Harold? ¡Lo sabía! Se le parece. Cuando yo empezaba, le hice una entrevista. Era muy famoso.
+16F1B|¿Le gusta la novela de Michael Walker?
+16F36|Qué zafiro tan impresionante. ¿Es auténtico?
+16F4E|Es un disco de un músico llamado Ted Adler.
+16F6E|No lo sé.
+16F75|No parece un recibo de nuestra empresa.
+16F8D|No lo sé.
+16F9E|Este es el manuscrito de Michael. Se parece mucho a su caso, ¿verdad? Está nominado este año al premio de autor novel de la MWA.
+16FF3|No lo sé.
+17002|Era una chica de cara sombría.
+17013|Yo soy Phoebe Collins. ¿Y usted...? ¿Quiere saber de Sara Shields? Está bien, hable.
+1704D|¿Qué pasa?
+17056|¿Quiere hablar con mi madre?
+17064|J.B. no creía que fuera a encontrar pruebas aquí.
+17080|¿Que la han matado? ¿Cuándo fue? ¿El 30 de diciembre...? Entonces la mataron ese mismo día...
+170C1|Sara nos devolvió el Lamento Azul.
+170E6|No lo sé.
+170F5|Mamá, ¿con quién hablas?
+17106|Ella nos encontró gracias al periódico y vino aquí.
+1712A|A mi padre, Mike Collins, lo engañó ese hombre.
+1714A|No lo sé.
+17151|No lo sé.
+17163|Por eso Sara, que lo sabía, nos devolvió el Lamento Azul.
+17192|Ese día. Ese día vino ella a este piso...
+171B0|A mi padre le robó el Lamento Azul ese David Steinhart con un engaño. Mi padre fue un tonto.
+171E7|«Esta es la prueba», dijo Phoebe, y le dio a J.B. un papel. Parecía una acción de alguna empresa.
+17228|Hicieron acciones falsas y engañaron a mi padre.
+1724A|Mi padre, engañado, se suicidó, y mi madre, ya lo ve, enfermó de la pena. Si perdimos la casa y las tierras y vivimos en Harlem, es todo culpa de ese hombre.
+172B2|Por favor, encuentre a quien mató a Sara. Se lo ruego.
+172D3|¿Esto es...? Sara le dio el Lamento Azul a mi madre. Nos lo devolvió. Pero mi madre ya no sabe ni lo que vale.
+17320|Yo no sé nada.
+17352|Sí, son acciones de la empresa falsa con la que nos engañó David Steinhart. Papel mojado.
+17389|La mujer, de mediana edad, tenía la mirada perdida.
+173A5|¿Quién eres? Vienes a quitarme mis bienes, ¿verdad? No se los daré a nadie.
+173C9|¡Fuera!
+173D2|Phoebe...
+173DF|¿Qué haces? ¡Quieto!
+173ED|¡¡Usted va a por mis bienes!!
+17406|¡¡El Lamento Azul es mío!!
+17419|...
+17427|¿Qué quiere...?
+17432|Ella... me pidió perdón.
+17448|Estás compinchado con ese hombre, ¿verdad?
+1745B|¡Devuélvemelo, estafador!
+17478|Se abrió la puerta y apareció una mujer con aspecto cansado.
+17491|Je, je, je...
+1749B|No se lo daré a nadie.
+174A9|...
+174B3|...
+174B7|No reaccionó.
+174E9|Era un hombre de aspecto serio.
+174FA|¿Es usted J.B. Harold? Encantado, soy Stephen Harris. El señor Gregory me habló de usted. Dicen que es el detective más listo de Liberty Town.
+17558|¿Ha averiguado algo?
+17569|No parecía haber nadie más a quien preguntar.
+1757F|J.B. no creía que fuera a encontrar pruebas aquí.

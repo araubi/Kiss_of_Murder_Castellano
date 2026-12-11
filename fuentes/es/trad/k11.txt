@@ -1,0 +1,121 @@
+# Banco 4 (3): Jennifer (fin), Warren Spencer, Jane, Jud
+190C6|Allí estaba Jennifer.
+190D1|Ella no contestó nada.
+190E0|Era un hombre de pelo negro y ojos castaño rojizo.
+190F8|El hombre tenía una mirada afilada.
+1910C|...
+19110|...
+19115|Soy Warren Spencer. ¿Y tú quién eres? ¿J.B. Harold, de la policía de Liberty Town? ¿De qué academia de policía saliste?
+19154|Soy detective de la policía de Nueva York. Este caso lo llevo yo. No necesito que alguien de fuera meta las narices.
+19196|¿Qué miras así?
+191A5|Hoy estoy solo.
+191B3|Me niego. No tienes ningún derecho a registrar el lugar del crimen.
+191D2|Deja el caso a la policía de Nueva York. Aquí no pintas nada.
+191F6|Deja el caso a la policía.
+19207|El asesino robó el zafiro. De eso no hay duda.
+19225|...
+19235|Ante J.B. apareció un hombre.
+1924F|No sé quién es el hombre de esta foto.
+1926B|Ese recibo es el móvil del asesino.
+1927E|¿El 30 de diciembre? Ese día mataron a Sara Shields.
+1929D|¡¿Q-qué miras así...?! ¡Que soy policía!
+192B6|El Lamento Azul aún no ha aparecido.
+192CF|No sabemos por dónde anda el asesino, pero hemos encontrado una prueba importante.
+192F4|¿Q-qué pasa...? ¿Dudas de lo que digo?
+1930A|«Esta es la prueba que quedó en el lugar del crimen». Spencer le enseñó a J.B. un papel arrugado: era un recibo.
+19352|Para un poli de pueblo será un razonamiento difícil. Sara le había prestado dinero al asesino, que fingió venir a devolvérselo, la mató y huyó con la joya.
+193AE|Ya no te necesitamos. Vuélvete a Liberty Town.
+193CD|Es la víctima de este caso.
+193DB|Es la hermana de la víctima.
+193E7|Tiene una coartada sólida. Está limpio.
+19402|No tiene nada que ver con este caso.
+19416|Ella encontró el cadáver.
+19425|Es el dueño de la tienda donde trabajaba la víctima.
+19437|En la investigación no ha salido nadie así.
+1947B|¡Qué falta de respeto! ¡Que soy policía!
+19490|No puedo contar secretos de la investigación.
+194A7|Buen trabajo, J.B. Te preparo un café.
+194BF|¿Qué pasa?
+194C6|J.B., gracias de verdad por venir.
+194E0|Y si vas a la biblioteca municipal de la Quinta Avenida, busca a Charlie Willis. Le he pedido que te ayude.
+19523|Sara murió entre las 22 y las 23 h. Según la policía, la causa fue una fractura en la nuca por un golpe con un jarrón que había allí. Llegó cadáver: «DOA».
+19583|Parece que la investigación de la policía no avanza nada.
+1959D|Parece que David Steinhart le dejó el Lamento Azul a Sara la noche del 29.
+195D2|No sabía que Sara Shields hubiera estado metida en un caso sin resolver.
+195FE|¿Cómo? ¿Que han matado a Michael Walker...?
+1961A|Parece que no hay testigos.
+1962C|¡¿Qué?! ¡¿Otro asesinato?!
+19639|¿También habrán matado a Billy McDonald? Dicen que su cadáver tenía un tatuaje en el brazo derecho.
+19669|¡Anda, J.B.! ¡Cuánto tiempo!
+1967D|24 años. Grupo sanguíneo A. Pelirroja, de ojos azules. Sus padres murieron en un accidente de tráfico cuando ella tenía 10 años.
+196C2|Oye, J.B., ¿quién sería el novio de Sara...?
+196DE|Hermana de Sara, 29 años. Hace 4 años se casó con David Steinhart, dueño de una empresa de bolsa. De su pasado no se sabe nada.
+1972C|J.B., tengo una pista del pasado de Karen. Parece que trabajó en Chinatown, en un local llamado «Restaurante Seiki».
+19770|Así que Karen sabía que Sara estaba enferma.
+19788|Beneficiario del seguro del Lamento Azul y marido de Karen. 34 años. Tras varios trabajos, hace 5 años fundó la Steinhart Company en Wall Street.
+197DB|Oye, J.B., parece que usa otro nombre: un «alias».
+197F2|33 años. Lleva cines y restaurantes y tiene mucho dinero. Tiene oficina en Wall Street y suele estar allí.
+1983D|¿Él también será sospechoso?
+1984D|Esposa de Dennis Holdman, 30 años, de Washington. Su padre preside el colegio de abogados: alguien influyente. No tienen hijos y viven en un piso de lujo del East Side.
+198B4|Parece que la galería «BB 96» la financia su padre.
+198D2|Dicen que se ha ido de la casa del East Side a la de sus padres.
+198F1|Dueño de la Joyería Christie, 47 años. Parece que trabajó en Tiffany. Hace 10 años se estableció por su cuenta.
+19942|Los padres adoran a sus hijas. J.B., ¿mi padre también será así?
+19976|Hija de Clark Evans. Se torció por el divorcio de sus padres y se ha ido de casa varias veces. Cuando se quedaba sin dinero, volvía con su padre.
+199C7|J.B., ahora Cindy podrá hablar con su padre de buenas maneras.
+199EB|25 años. Dice ser un prometedor autor de novela negra, pero no ha publicado ningún libro, no tiene trabajo fijo y siempre anda vagueando.
+19A41|Parece que Walker vive en un piso de SoHo.
+19A5E|¿Quién mataría a Michael?
+19A74|Guitarrista de rock. Ha publicado 3 álbumes. Tiene contrato con Howard Promotions, en el teatro de Broadway.
+19AC5|Así que Ted Adler quería a Sara.
+19ADC|Dependienta de BB 96. Trabaja allí desde hace un año.
+19AFD|Así que era la mujer de Michael.
+19B11|Madre de Ted Adler, 50 años. Viuda. Ahora hace de representante de su hijo único, Ted.
+19B50|Ella también da pena.
+19B60|25 años. No está claro quién es.
+19B7B|¿Es el detective que lleva el caso de Sara?
+19B90|J.B., he preguntado a la policía: en la comisaría 6 no hay ningún detective Spencer.
+19BBF|Parece que antes sí fue detective de la policía de Nueva York. Lo echaron cuando descubrieron que aceptaba sobornos de la mafia.
+19C03|Se llama de verdad Larry Jones y tiene 24 años. Es actor de Howard Promotions.
+19C2B|J.B., parece que es verdad que es gay. Además, Larry y Michael Walker fueron al mismo instituto.
+19C6D|Monitora de aeróbic, 22 años. A veces trabaja también de modelo.
+19C9A|¿Y si quien llamaba a Sara para molestarla era ella?
+19CC4|Así que era ella.
+19CD3|¡Qué maravilla! ¿Este es el Lamento Azul? Tendrá unos 50 quilates.
+19CF7|¿Cómo? ¿Que es falso...?
+19D0A|¿Quién le contaría a Sara quién era el verdadero dueño del Lamento Azul?
+19D2E|Un disco. El álbum se titula «Life and Times».
+19D53|Es un botón de camisa de hombre.
+19D62|Así que Ted Adler estuvo en el cuarto de Sara.
+19D83|Parece un pendiente caro.
+19D91|Seguro que es de Vicky.
+19DA6|En el sitio del destinatario está la firma de Sara Shields.
+19DCE|Es pintalabios. De color rosa intenso.
+19DE3|Parece que no es de Sara.
+19DF5|Es un billete de trasbordo de autobús, con fecha del 29 de diciembre.
+19E1A|¿Con quién se vería Sara ese día?
+19E33|Es un anillo de zafiro.
+19E42|Tengo que devolvérselo a Cindy.
+19E57|Una pulsera de Tiffany. En la caja hay una tarjeta de Navidad: «Para mi querida Sara».
+19E93|¿Esta tarjeta es falsa? Está muy bien hecha.
+19EB2|«...Yo ya no puedo volver a ser la de antes... por eso, mi amor por ti...». J.B., es una carta de Sara desde Liberty Town a Dennis Holdman.
+19F02|¿Sara querría a ese hombre?
+19F1C|Es un calendario de 1987. El 30 de diciembre está marcado: el día en que mataron a Sara.
+19F52|Este es el manuscrito de la novela de Michael Walker... Es verdad, se parece mucho al caso de Sara.
+19F8A|J.B., ¿no es igual que la que llevaba el hombre de la foto?
+19FB1|Es un informe médico de Sara Shields: anemia aplásica... ¡Eso es una leucemia!
+19FEF|Es la foto que tenía Betty Jansen, la compañera de Sara.
+1A011|Es un pañuelo de encaje manchado de sangre.
+1A029|Esta acción es de una empresa llamada D.D.B. Company. Mira, por detrás sale el Banco de Nueva York, de Wall Street.
+1A075|¿Lo sabría Sara?
+1A08C|J.B., ¿cómo ha ido?
+1A099|¡J.B.! Gracias por venir. Te estaba esperando.
+1A0B0|Este invierno es duro para un viejo. El cuerpo no me responde. Pero contigo aquí tengo fuerza de cien. Cuento contigo, J.B.
+1A0EF|En el jarrón del crimen solo había huellas de Sara. J.B., puede que fuera un crimen muy planeado.
+1A130|¿Qué buscaría el que mató a Sara?
+1A147|J.B., ya vamos teniendo sospechosos: Michael y Jennifer, Ted e Iris, David y Karen, Dennis y Vicky... El asesino está entre la gente de Sara.
+1A19F|¿Quien sepa dónde está esta joya será el que mató a Sara?
+1A1C0|J.B., quizá el robo del Lamento Azul sea una tapadera para el asesinato de Sara.
+1A1EF|¿La culpable de este caso es Sara...?
+1A202|Sí, hubo un caso así. Pero no creo que tenga nada que ver con este.
+1A23E|Quién iba a pensar que era cosa de Bill Robbins.

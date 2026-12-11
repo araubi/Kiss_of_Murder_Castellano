@@ -1,0 +1,111 @@
+# Mensajes comunes (2) y banco 1 (1)
+10873|Sí, leí en el periódico que habían matado a Sara.
+1088D|¿Que yo soy la asesina? ¡Qué disparate!
+108A1|¿Joyas? ¿Zafiros? ¿De qué habla?
+108B9|No lo sé.
+108C8|J.B. hizo llamar a Emily Cassidy.
+108E2|¿El 30 de diciembre? Pues no me acuerdo de lo que hice el año pasado.
+10909|Ah, ya me acuerdo. Ese día, después de clase, tomé un café y me fui a casa. ¿El nombre del sitio? Cómo quiere que me acuerde de eso.
+1095C|¿De qué habla? No le entiendo.
+1096D|¿Eh? ¿D-de qué habla? ¡Yo no sé nada! ¡Yo no le hacía llamadas molestas a Sara...!
+109A0|Yo siempre estoy enamorada. Ted es uno más de la lista.
+109D2|Nada en especial.
+109DA|Por cierto, ¿y usted de qué conocía a Sara?
+109F6|Una vez discutí con Sara por Ted, pero nada más. Yo no soy de las que guardan rencor.
+10A38|No lo sé.
+10A57|Salí en uno de sus vídeos. Después del rodaje, Ted me llamó y luego... bueno, ya se lo imagina.
+10A9C|No lo sé.
+10AA3|Si no fuera por esa madre suya, Ted podría vivir más a su aire.
+10ACF|No conozco a esa persona.
+10AE0|Es un actor joven de Howard Promotions. Que quede entre nosotros: a ese no le gustan las mujeres.
+10B14|¿Qué? ¿A qué viene eso ahora?
+10B29|¿Y esto qué?
+10B3C|Parecía una chica alegre y simpática.
+10B51|¿Quiere saber de Sara? No como el abuelo que vino antes... ¡Usted es encantador! Le contaré todo. Soy Annie Davis. ¡Encantada, señor Harold!
+10BA6|¿Qué pasa?
+10BB0|Hoy estoy yo sola.
+10BC0|J.B. no creía que fuera a encontrar pruebas aquí.
+10BDA|Pues sí. Un asesinato en el piso de al lado, qué susto. Quién iba a pensar que matarían a Sara.
+10C13|Sí, eso también lo oí. El asesino de Sara iba detrás de esa joya, ¿no?
+10C3E|¿De qué me habla?
+10C4A|¿Anda, que lo han matado? No lo sabía.
+10C67|No lo sé.
+10C6F|Sara y yo éramos buenas amigas. Coincidíamos cada mañana en el autobús y acabamos charlando. Nos visitábamos a menudo.
+10CC4|Es la hermana de Sara. La vi en el entierro. Con su hermana asesinada, ni cara de pena: muy maquillada y vestida de forma llamativa. Me cayó fatal.
+10D2B|¿El hermano de Sara...? Ah, sí. Una vez que estaba en su casa la llamaron y Sara dijo «hermano». Será esa persona.
+10D93|No lo sé.
+10D9E|Soy fan suya. Sus melodías tan sensibles me llegan al alma.
+10DCA|Ese vino una vez a mi casa cuando Sara no estaba. Me preguntó cuándo volvería. Tenía mucha prisa y estaba muy nervioso.
+10E29|Ese era un pesado que no dejaba en paz a Sara. Un creído y un idiota. Sara le dijo que no bien clarito.
+10E74|No lo sé.
+10E7B|¡Bienvenido!
+10E85|¡Anda, si es el señor Harold!
+10E93|Ese día hubo una fiesta con los amigos en un loft de SoHo. Al principio fue muy fina, pero acabó en juerga, como siempre. Volví a casa al amanecer.
+10EFE|¿El novio de Sara? No hablaba mucho de sí misma, pero tan guapa... los hombres no la dejarían tranquila. Su teléfono sonaba casi cada noche.
+10F62|Oiga, el novio de Sara será un empresario, ¿no? En Navidad la trajeron en un cochazo.
+10F9B|«Me quedé un disco de Sara y ahora no sé qué hacer... ¿Se lo devuelve a su hermana?». Annie le dio a J.B. un LP.
+11003|Señor Harold, la próxima vez venga a verme a mi piso.
+11021|Qué voz tan interesante tiene. Cuénteme más cosas.
+11044|¡Qué maravilla! ¿Es auténtica?
+11054|Es el disco de Ted Adler. Creo que fue el día de Navidad. Sara me lo trajo a casa para prestármelo. Estaba desanimada y rara.
+110B4|No lo sé.
+110BB|Nunca oí que Sara le prestara dinero a nadie.
+110DA|No lo sé.
+110E1|Sara siempre cambiaba de autobús para ir al trabajo. El 29 no hizo trasbordo... ¿la llevaría alguien?
+1111F|No lo sé.
+11134|Esta mujer es Sara. Pero no sé quién es el que sale a su lado.
+1115F|No lo sé.
+11166|Era un hombre de aspecto nervioso.
+11178|J.B. dijo que era investigador de Heartsafe y decidió hablar con Roy Baker.
+111AA|¿Qué viene a preguntar ahora?
+111BD|Estoy solo.
+111C6|J.B. no creía que fuera a encontrar pruebas aquí.
+111E6|¿Otra vez eso? Ya se lo he contado mil veces a la policía. Esa noche estuve con el presidente de la Steinhart Company.
+1122D|Yo nunca he visto las joyas del señor Steinhart.
+11253|No lo sé.
+1125A|Yo no tengo nada que ver con ningún delito.
+1126D|No lo sé. Qué hombre más pesado.
+1127F|La muerta era la hermana de la señora Steinhart, ¿no? La vi una vez con el señor Steinhart. Era muy guapa.
+112CD|Conozco al señor Steinhart desde hace 4 o 5 años. Es joven, pero un empresario muy serio.
+11302|Para subir en esta ciudad, habrá hecho alguna que otra trampa. Pero eso no tiene nada que ver con lo de ahora.
+11349|No conozco bien a la señora Steinhart.
+11360|No lo sé.
+11366|No me suena ese nombre.
+1137F|Salió el presidente de Baker y Cía.
+11394|Usted otra vez...
+1139F|Ese día estuve bebiendo con el señor Steinhart y un empleado joven suyo en un club de Broadway. El club se llama M&M.
+113E7|Va muy bien. Je, je...
+113F9|Me parece que nos hemos visto antes... No, me habré confundido.
+1142E|¿Así que este es el famoso zafiro? Impresionante.
+11446|No sé qué es eso.
+11454|Vaya, parece el mismo tipo de recibo que usan en la Steinhart Company...
+11481|No lo sé.
+114A2|El dueño del restaurante miraba a J.B. con desconfianza.
+114C4|«¿Qué quelel usted de mí? Yo, Tom Mancini. Yo, dueño aquí. ¿Usted quién sel?». J.B. dijo que era investigador de seguros.
+11510|¿Qué quelel hablal conmigo?
+11520|Hay camalela. ¿Quelel hablal con ella?
+11535|Usted molestal clientes. No sel bienvenido.
+11550|Asesinatos, nada que vel con este local. Policía, no gracias.
+11572|Yo no entendel. Yo nada que vel con delitos. No hablal cosas lalas en mi local, pol favol.
+115A9|Ya sel hola de il. ¿Entendel que yo ocupado? Yo no sabel nada.
+115CF|¿Ese hombre muelto? ¿Sel veldad? Qué miedo.
+115EE|No sabel.
+115FA|¿Quelel algo?
+11606|No conocel esa mujel.
+11612|Ella sel helmana de Kalen. Vino aquí a pleguntal pol Kalen.
+11631|No sabel, no sabel.
+1163E|Kalen tlabajó en este local. Cuidaba mucho de su helmana. Chica buena y muy tlabajadola.
+11671|¿Pol qué buscal el pasado de Kalen? Ahola Kalen sel señola de plesidente. Pasado sel pasado.
+116A8|No sabel. Yo no sabel.
+116BA|No sabel.
+116C5|Ese hombre vino aquí a pleguntal pol Kalen. Hombre muy antipático.
+116EE|No sabel.
+116FC|No sabel. No acoldal bien.
+1170F|No sabel. Yo nada que vel con joyas.
+11728|No hay nada.
+11733|A lo mejol ese Walkel chantajeaba a Kalen... No, nada, nada. Yo hablal solo.
+11773|Esto sel bola de clistal.
+11780|No sabel.
+11793|No sabel.
+117AC|No sabel.
+117B7|Parecía una mujer seria.

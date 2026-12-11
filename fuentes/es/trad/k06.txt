@@ -1,0 +1,121 @@
+# Banco 2 (2): Deborah, Howard, Myers, Royce, Joan Ford, Eddie
+14288|No me diga que Cindy tiene algo que ver con ese caso.
+142A8|¿De qué habla?
+142B4|No lo sé.
+142BB|Pues sí. Dicen que ha muerto el hombre que trajo Cindy. Menudo susto me llevé.
+142EF|No lo sé.
+142F6|¿Qué desea?
+142FF|Vaya joya nos buscó el señor Holdman. Si a una mujer la matan, algo habrá hecho. Menos mal que no la contratamos.
+1435C|Sí, a veces viene a comer aquí.
+14378|Es mi nieta. Sus padres se divorciaron y, de pura soledad, se ha juntado con malas compañías. Pero en el fondo es una pobre niña. Y la culpa es de su padre.
+143D7|Carol también lloró mucho por ese hombre.
+143F3|Ah, ese que dice que es novelista. Un hombre presumido y antipático.
+1441C|Dice que es la hermana del tal Michael. Vino a preguntar si su hermano nos debía dinero. Hacer llorar a una hermana tan buena... qué vergüenza.
+1447A|Sí, ese día teníamos todo reservado. Mi nieta vino con su novio, pero no había mesa y se fueron.
+144C8|Quien prueba la langosta de esta casa ya no puede dejarla. Pruébela antes de irse, por favor.
+144F8|Oiga, ¿lo sabía? Dicen que a ese Michael Walker lo han matado en Central Park.
+14535|No sé nada.
+14563|El hombre trabajaba muy atareado en su mesa.
+1457F|Ahora estoy ocupado. La agenda de Ted está llena hasta el año que viene. Mire, ahí... ¿Eh? ¿No es usted de la tele? Ah, yo soy Frank Howard, el presidente.
+145DE|Sea breve, por favor.
+145EE|Ahora mismo está aquí uno de mis artistas, Larry Jones. ¿Lo llamo?
+1461D|Lo siento, hoy estoy solo. Por cierto, Larry ha dejado de ser actor y se ha vuelto a su pueblo. Entre nosotros: quizá sea lo mejor para él.
+14679|J.B. no creía que fuera a encontrar pruebas aquí.
+14690|Eso no tiene que ver con nosotros.
+1469B|Ted es nuestra estrella. Nada de escándalos, ¿eh?
+146B8|¿De qué se trata?
+146C3|No lo sé.
+146CC|Dicen que han matado a un amigo de Larry. No me diga que ahora Larry tiene algo que ver.
+14704|No quiero más líos.
+14714|¿Aún tiene algo que hablar?
+14720|Dicen que ha muerto. De saber que pasaría esto, la madre de Ted no se habría opuesto a lo suyo.
+14761|Ted es músico de la casa. Su nuevo LP se vende muy bien. Yo confío en su sensibilidad.
+1479F|Esa madre es tremenda. Lo que se vuelca en su hijo no es normal.
+147CE|Como actor, a Larry le falta chispa. Es demasiado blando. Por eso siempre suspende las audiciones por un pelo.
+14818|Ah, Emily. Ya sabe, de esas a las que les chiflan las estrellas. Le vale cualquiera con tal de que sea famoso. Qué cruz.
+1485F|¿No era amigo de Larry? Decía que era novelista, pero ¿será verdad?
+1488D|Al llegar J.B. a la oficina de Howard Promotions, salió un hombre.
+148AD|Ah, es usted.
+148B3|Ese día estuvimos encerrados grabando en un estudio de Broadway.
+148D7|Y encima Ted se escapó del estudio y tardó 2 horas en volver. Vaya apuro.
+14906|Una productora no da tanto dinero como parece desde fuera.
+1492D|Quiero que Ted salga con una buena mujer.
+14947|Salió bien. El disco es bueno: va de desamor, y la guitarra de Ted te hace llorar.
+1498D|No será usted policía, ¿verdad? Nada de escándalos. Sobre todo, de los que no dan dinero.
+149C9|Qué maravilla, un zafiro.
+149D5|¿También es fan de Ted? Ha salido a la vez en CD y en casete. Cómprelo, ¿eh?
+14A00|Vaya, esto es... un botón de camisa de Ted. Sí, sin duda. Se la hicieron a medida para las fotos del álbum, por eso me acuerdo.
+14A4C|No lo sé.
+14A5F|Es que un actor de la casa se metió en un fraude con tarjetas de crédito. Controlar a los artistas es muy duro.
+14AA3|No lo sé.
+14AB8|El dueño del club tenía cara afable.
+14AD1|Soy Ronald Myers, el dueño. ¿Con quién tengo el gusto? Vaya, el señor J.B. Harold. Encantado.
+14B09|¿Algo más?
+14B15|Los demás están ocupados; le atenderé yo.
+14B32|¿Qué dice que quiere investigar aquí?
+14B48|Sí, lo sé. A la hermana de la señora Steinhart le pasó una desgracia, ¿no?
+14B72|Pues nunca le he oído hablar de joyas.
+14B92|No lo sé.
+14BA2|Pues creo que nunca lo he visto.
+14BBF|Viene a menudo. Bebe con mucho estilo y a lo grande. Sobre todo cuando viene con una mujer joven y guapa... Ay, perdone, tonterías mías.
+14C1A|Sí, lo conozco. Viene a veces, recomendado por el señor Steinhart. Aunque este año aún no lo he visto.
+14C69|No lo sé.
+14C7E|J.B. le dijo a un camarero que quería preguntar por David Steinhart. Del fondo salió un hombre mayor que parecía el encargado.
+14CBC|Al ver a J.B., apareció Myers.
+14CD3|Sí, el señor Steinhart estuvo con el presidente de Baker y Cía., creo que hasta las 11. Pero esa noche había mucha gente: no sé si estuvo en su mesa todo el rato.
+14D40|La próxima vez venga a tomar algo con calma. Le esperamos.
+14D69|Lo siento, pero yo no sé nada.
+14DA6|El hombre llevaba un llamativo traje de escena.
+14DBD|¿Howard Promotions? Ahora no hay nadie. ¿Yo? Royce Lyons Jr., una estrella. ¿No me conoce? Ya, no soy famoso...
+14E19|¿Se le olvidó preguntar algo?
+14E31|No había nadie más por allí.
+14E41|¿Qué hace usted a gatas por el suelo?
+14E5A|Sí, ya me enteré de que mataron a la novia de Ted.
+14E7A|Pues no sé de qué me habla.
+14E90|No lo sé.
+14EA0|Con esa chica Ted iba en serio. No la miraba como a las ligeras tipo Emily Cassidy.
+14EEB|Es buen tío, pero demasiado ingenuo y perfeccionista. Como guitarrista tiene un talento enorme, pero estar con él cansa.
+14F49|A su madre no la soporto.
+14F61|La chica de aeróbic que perseguía a Ted. Hubo un tiempo en que estaba loca por él. Si quiere verla, vaya a la academia de baile «Pineapple», en SoHo.
+14FD3|J.B. entró en el teatro por la puerta de atrás. Justo salía un hombre del camerino.
+14FFB|En el pasillo estaba Royce Lyons Jr.
+15014|Ese día fue mi último trabajo del año: hacer los coros en la grabación de Ted.
+15053|Ahora que lo dice, ese día Ted estaba un poco raro.
+15078|¿Es usted periodista? Entonces la entrevista se cobra.
+150A0|Yo no lo sé.
+150AC|Es un disco de Ted, firmado por él. Será un regalo de amor de Ted para ella.
+150E6|No lo sé.
+1510F|La dependienta parecía aburrida.
+1511F|¿Quiere saber de Sara? ¿Así que usted es el investigador del seguro? Es mucho más joven de lo que dijo Betty. Señor Harold... Yo soy Joan Ford.
+15175|¿Qué pasa?
+15180|No había nadie más.
+1518B|Aquí no se podía registrar nada.
+1519C|Lo de Sara fue un golpe. Aún no han encontrado al asesino, ¿verdad?
+151CA|Pues sí. Yo no supe que Sara guardaba esa joya hasta que la mataron. Que ella enseñara joyas a un cliente porque se lo pidiera... no tiene ningún sentido.
+1522E|¿De qué habla?
+1523B|¿Que han matado a ese hombre? No lo sabía.
+15256|No lo sé.
+1525E|Sara y yo éramos buenas amigas. Parecía fría, pero era sincera y buena. Como la malinterpretaban, había gente que hablaba de ella como Betty.
+152B8|El presidente ha cambiado mucho desde que se divorció.
+152D7|Es la hija del presidente. Quizá se rebela así contra su padre solo porque se siente sola.
+15314|Es una clienta de la casa.
+15322|No lo sé.
+15329|¿No era el que perseguía a Sara? Así que, cuando Sara le dio calabazas, se pasó a Cindy.
+15367|Ah, a ese lo conozco. Antes de Navidad vino aquí a pedir la dirección de Sara.
+153A6|J.B. fue a la sección de la Joyería Christie de la planta baja. Una dependienta se le acercó.
+153DB|¡Anda, si es el señor Harold!
+153E9|Ese día, al cerrar, llevé la recaudación a la central del East Side. Serían las 9, pero el presidente había salido.
+15445|De eso Sara nunca me habló.
+1545B|Me dijo que le gustaba alguien.
+15472|Con Betty no se llevaba muy bien.
+15491|Ahora que lo dice, Sara me contó una vez que últimamente recibía llamadas molestas. Casi cada noche, sin parar.
+154E1|¿Eh? ¿Este es el Lamento Azul? A ver... Señor Harold, no me tome el pelo. Es una imitación. Muy buena, pero es cristal.
+15535|No lo sé.
+1553E|Oiga, esta firma no es la letra de Sara.
+15552|No lo sé.
+15557|Sara nunca usaba un pintalabios de ese color.
+15571|Yo no lo sé.
+15596|El encargado tenía cara de buena persona.
+155AB|«Pos sí, aquí el encargao, Eddie Kahn. ¿Y qué quié usté de Billy?». Hablaba con un acento de pueblo muy cerrado.
+155EE|¿Pos qué, aún tié más que hablar?
+155FD|¡Billy! ¡Que te buscan, hombre!
